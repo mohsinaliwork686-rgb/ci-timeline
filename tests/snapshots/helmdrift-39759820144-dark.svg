@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="508" viewBox="0 0 960 508" role="img" aria-labelledby="t d">
+<title id="t">mohsinaliwork686-rgb/helmdrift · ci #1</title>
+<desc id="d">1m 22s across 14 jobs · critical path 1m 20s running (98%) + 2s waiting. Critical path: cluster (1m 20s). Speeding up cluster would save up to 2s.</desc>
+<style>text{font-family:system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;font-size:12px}.num{font-variant-numeric:tabular-nums}.title{font-size:16px;font-weight:600}.sub{font-size:13px}.small{font-size:11px}.strong{font-weight:600}.hit{fill:transparent}.grid,.axis,.link{stroke-width:1;fill:none}.wait-crit,.wait-other{stroke-width:2;stroke-linecap:round;fill:none}.halo{stroke-width:4px;stroke-linejoin:round;paint-order:stroke}.bg{fill:#191919}.t1{fill:#efefef}.t2{fill:#9c9c9c}.grid{stroke:#303030}.axis{stroke:#474747}.crit{fill:#338ced}.other{fill:#474747}.wait-crit{stroke:#338ced}.wait-other{stroke:#9c9c9c}.halo{stroke:#191919}.gap{fill:#191919}.link{stroke:#9c9c9c}.inside{fill:#ffffff}.bad{fill:#dc3c3d}</style>
+<rect class="bg" x="0" y="0" width="960" height="508"/>
+<text class="t1 title" x="24" y="34">mohsinaliwork686-rgb/helmdrift · ci #1</text>
+<text class="t2 sub" x="24" y="56">1m 22s across 14 jobs · critical path 1m 20s running (98%) + 2s waiting</text>
+<rect class="crit" x="24" y="70" width="12" height="12" rx="3"/>
+<text class="t2" x="42" y="80">Critical path</text>
+<rect class="other" x="157.6" y="70" width="12" height="12" rx="3"/>
+<text class="t2" x="175.6" y="80">Other jobs</text>
+<path class="wait-other" d="M270.6 76H280.6"/>
+<text class="t2" x="287.6" y="80">Waiting to start</text>
+<line class="grid" x1="242.4" y1="98" x2="242.4" y2="468"/>
+<text class="t2 small num" x="242.4" y="486" text-anchor="middle">0</text>
+<line class="grid" x1="343.7" y1="98" x2="343.7" y2="468"/>
+<text class="t2 small num" x="343.7" y="486" text-anchor="middle">15s</text>
+<line class="grid" x1="444.9" y1="98" x2="444.9" y2="468"/>
+<text class="t2 small num" x="444.9" y="486" text-anchor="middle">30s</text>
+<line class="grid" x1="546.2" y1="98" x2="546.2" y2="468"/>
+<text class="t2 small num" x="546.2" y="486" text-anchor="middle">45s</text>
+<line class="grid" x1="647.5" y1="98" x2="647.5" y2="468"/>
+<text class="t2 small num" x="647.5" y="486" text-anchor="middle">1m</text>
+<line class="grid" x1="748.7" y1="98" x2="748.7" y2="468"/>
+<text class="t2 small num" x="748.7" y="486" text-anchor="middle">1m 15s</text>
+<line class="axis" x1="242.4" y1="468" x2="796" y2="468"/>
+<g><title>cluster · success · waited 2s, ran 1m 20s · on the critical path</title>
+<text class="t1 strong" x="24" y="121">cluster</text>
+<path class="wait-crit" d="M243.4 117H254.9"/>
+<rect class="crit" x="255.9" y="110" width="540.1" height="14" rx="3"/>
+<rect class="gap" x="268.4" y="110" width="2" height="14"/>
+<rect class="gap" x="275.2" y="110" width="2" height="14"/>
+<rect class="gap" x="558.7" y="110" width="2" height="14"/>
+<rect class="gap" x="666.7" y="110" width="2" height="14"/>
+<rect class="gap" x="768" y="110" width="2" height="14"/>
+<rect class="hit" x="262.7" y="106" width="6.8" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="269.4" y="106" width="6.8" height="22"><title>Run actions/setup-python@v7 · 1s</title></rect>
+<rect class="hit" x="276.2" y="106" width="283.6" height="22"><title>Run helm/kind-action@v1 · 42s</title></rect>
+<rect class="hit" x="559.7" y="106" width="108" height="22"><title>Run pip install -e . · 16s</title></rect>
+<rect class="hit" x="667.7" y="106" width="101.3" height="22"><title>Run ./scripts/e2e.sh · 15s</title></rect>
+<rect class="hit" x="769" y="106" width="13.5" height="22"><title>Post Run helm/kind-action@v1 · 2s</title></rect>
+<text class="inside small" x="282.2" y="120.5">Run helm/kind-action@v1</text>
+<rect class="bg" x="799" y="110" width="47.6" height="15"/>
+<text class="small halo" x="802" y="121"><tspan class="t1 num">1m 20s</tspan></text>
+</g>
+<g><title>lint · failure · waited 2s, ran 22s · 58s of slack</title>
+<text class="t2" x="24" y="147">lint</text>
+<path class="wait-other" d="M243.4 143H254.9"/>
+<rect class="other" x="255.9" y="136" width="148.5" height="14" rx="3"/>
+<rect class="gap" x="268.4" y="136" width="2" height="14"/>
+<rect class="gap" x="275.2" y="136" width="2" height="14"/>
+<rect class="hit" x="262.7" y="132" width="6.8" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="269.4" y="132" width="6.8" height="22"><title>Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="276.2" y="132" width="114.8" height="22"><title>Run pip install -e ".[dev]" · 17s</title></rect>
+<rect class="bg" x="407.4" y="136" width="87.2" height="15"/>
+<text class="small halo" x="410.4" y="147"><tspan class="t2 num">22s</tspan><tspan class="bad" dx="6">✕</tspan><tspan class="t2" dx="4">failed</tspan></text>
+</g>
+<g><title>test (macos-latest, 3.11) · success · waited 3s, ran 40s · 39s of slack</title>
+<text class="t2" x="24" y="173">test (macos-latest, 3.11)</text>
+<path class="wait-other" d="M243.4 169H261.7"/>
+<rect class="other" x="262.7" y="162" width="270" height="14" rx="3"/>
+<rect class="gap" x="275.2" y="162" width="2" height="14"/>
+<rect class="gap" x="288.7" y="162" width="2" height="14"/>
+<rect class="gap" x="295.4" y="162" width="2" height="14"/>
+<rect class="gap" x="302.2" y="162" width="2" height="14"/>
+<rect class="gap" x="315.7" y="162" width="2" height="14"/>
+<rect class="gap" x="457.4" y="162" width="2" height="14"/>
+<rect class="gap" x="504.7" y="162" width="2" height="14"/>
+<rect class="gap" x="511.4" y="162" width="2" height="14"/>
+<rect class="hit" x="262.7" y="158" width="13.5" height="22"><title>Set up job · 2s</title></rect>
+<rect class="hit" x="276.2" y="158" width="13.5" height="22"><title>Run actions/checkout@v7 · 2s</title></rect>
+<rect class="hit" x="289.7" y="158" width="6.8" height="22"><title>Run actions/setup-python@v7 · 1s</title></rect>
+<rect class="hit" x="296.4" y="158" width="6.8" height="22"><title>Run azure/setup-helm@v5 · 1s</title></rect>
+<rect class="hit" x="303.2" y="158" width="13.5" height="22"><title>Run python -m pip install --upgrade pip · 2s</title></rect>
+<rect class="hit" x="316.7" y="158" width="141.8" height="22"><title>Run pip install -e ".[dev]" · 21s</title></rect>
+<rect class="hit" x="458.4" y="158" width="47.3" height="22"><title>Run pytest · 7s</title></rect>
+<rect class="hit" x="505.7" y="158" width="6.8" height="22"><title>Post Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="512.4" y="158" width="6.8" height="22"><title>Complete job · 1s</title></rect>
+<rect class="bg" x="535.7" y="162" width="27.8" height="15"/>
+<text class="small halo" x="538.7" y="173"><tspan class="t2 num">40s</tspan></text>
+</g>
+<g><title>test (macos-latest, 3.12) · success · waited 3s, ran 38s · 41s of slack</title>
+<text class="t2" x="24" y="199">test (macos-latest, 3.12)</text>
+<path class="wait-other" d="M243.4 195H261.7"/>
+<rect class="other" x="262.7" y="188" width="256.5" height="14" rx="3"/>
+<rect class="gap" x="275.2" y="188" width="2" height="14"/>
+<rect class="gap" x="288.7" y="188" width="2" height="14"/>
+<rect class="gap" x="295.4" y="188" width="2" height="14"/>
+<rect class="gap" x="322.4" y="188" width="2" height="14"/>
+<rect class="gap" x="457.4" y="188" width="2" height="14"/>
+<rect class="gap" x="491.2" y="188" width="2" height="14"/>
+<rect class="gap" x="497.9" y="188" width="2" height="14"/>
+<rect class="hit" x="262.7" y="184" width="13.5" height="22"><title>Set up job · 2s</title></rect>
+<rect class="hit" x="276.2" y="184" width="13.5" height="22"><title>Run actions/checkout@v7 · 2s</title></rect>
+<rect class="hit" x="289.7" y="184" width="6.8" height="22"><title>Run azure/setup-helm@v5 · 1s</title></rect>
+<rect class="hit" x="296.4" y="184" width="27" height="22"><title>Run python -m pip install --upgrade pip · 4s</title></rect>
+<rect class="hit" x="323.4" y="184" width="135" height="22"><title>Run pip install -e ".[dev]" · 20s</title></rect>
+<rect class="hit" x="458.4" y="184" width="33.8" height="22"><title>Run pytest · 5s</title></rect>
+<rect class="hit" x="492.2" y="184" width="6.8" height="22"><title>Post Run actions/setup-python@v7 · 1s</title></rect>
+<rect class="hit" x="498.9" y="184" width="6.8" height="22"><title>Complete job · 1s</title></rect>
+<rect class="bg" x="522.2" y="188" width="27.8" height="15"/>
+<text class="small halo" x="525.2" y="199"><tspan class="t2 num">38s</tspan></text>
+</g>
+<g><title>test (macos-latest, 3.13) · success · waited 4s, ran 35s · 43s of slack</title>
+<text class="t2" x="24" y="225">test (macos-latest, 3.13)</text>
+<path class="wait-other" d="M243.4 221H268.4"/>
+<rect class="other" x="269.4" y="214" width="236.3" height="14" rx="3"/>
+<rect class="gap" x="281.9" y="214" width="2" height="14"/>
+<rect class="gap" x="295.4" y="214" width="2" height="14"/>
+<rect class="gap" x="302.2" y="214" width="2" height="14"/>
+<rect class="gap" x="329.2" y="214" width="2" height="14"/>
+<rect class="gap" x="443.9" y="214" width="2" height="14"/>
+<rect class="gap" x="477.7" y="214" width="2" height="14"/>
+<rect class="gap" x="484.4" y="214" width="2" height="14"/>
+<rect class="hit" x="276.2" y="210" width="6.8" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="282.9" y="210" width="13.5" height="22"><title>Run actions/checkout@v7 · 2s</title></rect>
+<rect class="hit" x="296.4" y="210" width="6.8" height="22"><title>Run actions/setup-python@v7 · 1s</title></rect>
+<rect class="hit" x="303.2" y="210" width="27" height="22"><title>Run python -m pip install --upgrade pip · 4s</title></rect>
+<rect class="hit" x="330.2" y="210" width="114.8" height="22"><title>Run pip install -e ".[dev]" · 17s</title></rect>
+<rect class="hit" x="444.9" y="210" width="33.8" height="22"><title>Run pytest · 5s</title></rect>
+<rect class="hit" x="478.7" y="210" width="6.8" height="22"><title>Post Run actions/setup-python@v7 · 1s</title></rect>
+<rect class="hit" x="485.4" y="210" width="6.8" height="22"><title>Complete job · 1s</title></rect>
+<rect class="bg" x="508.7" y="214" width="27.8" height="15"/>
+<text class="small halo" x="511.7" y="225"><tspan class="t2 num">35s</tspan></text>
+</g>
+<g><title>test (macos-latest, 3.14) · success · waited 3s, ran 36s · 43s of slack</title>
+<text class="t2" x="24" y="251">test (macos-latest, 3.14)</text>
+<path class="wait-other" d="M243.4 247H261.7"/>
+<rect class="other" x="262.7" y="240" width="243" height="14" rx="3"/>
+<rect class="gap" x="288.7" y="240" width="2" height="14"/>
+<rect class="gap" x="302.2" y="240" width="2" height="14"/>
+<rect class="gap" x="308.9" y="240" width="2" height="14"/>
+<rect class="gap" x="329.2" y="240" width="2" height="14"/>
+<rect class="gap" x="450.7" y="240" width="2" height="14"/>
+<rect class="gap" x="477.7" y="240" width="2" height="14"/>
+<rect class="gap" x="484.4" y="240" width="2" height="14"/>
+<rect class="hit" x="276.2" y="236" width="13.5" height="22"><title>Set up job · 2s</title></rect>
+<rect class="hit" x="289.7" y="236" width="13.5" height="22"><title>Run actions/checkout@v7 · 2s</title></rect>
+<rect class="hit" x="303.2" y="236" width="6.8" height="22"><title>Run azure/setup-helm@v5 · 1s</title></rect>
+<rect class="hit" x="309.9" y="236" width="20.3" height="22"><title>Run python -m pip install --upgrade pip · 3s</title></rect>
+<rect class="hit" x="330.2" y="236" width="121.5" height="22"><title>Run pip install -e ".[dev]" · 18s</title></rect>
+<rect class="hit" x="451.7" y="236" width="27" height="22"><title>Run pytest · 4s</title></rect>
+<rect class="hit" x="478.7" y="236" width="6.8" height="22"><title>Post Run actions/setup-python@v7 · 1s</title></rect>
+<rect class="hit" x="485.4" y="236" width="6.8" height="22"><title>Complete job · 1s</title></rect>
+<rect class="bg" x="508.7" y="240" width="27.8" height="15"/>
+<text class="small halo" x="511.7" y="251"><tspan class="t2 num">36s</tspan></text>
+</g>
+<g><title>test (ubuntu-latest, 3.11) · success · waited 3s, ran 32s · 47s of slack</title>
+<text class="t2" x="24" y="277">test (ubuntu-latest, 3.11)</text>
+<path class="wait-other" d="M243.4 273H261.7"/>
+<rect class="other" x="262.7" y="266" width="216" height="14" rx="3"/>
+<rect class="gap" x="275.2" y="266" width="2" height="14"/>
+<rect class="gap" x="281.9" y="266" width="2" height="14"/>
+<rect class="gap" x="288.7" y="266" width="2" height="14"/>
+<rect class="gap" x="315.7" y="266" width="2" height="14"/>
+<rect class="gap" x="430.4" y="266" width="2" height="14"/>
+<rect class="gap" x="457.4" y="266" width="2" height="14"/>
+<rect class="hit" x="269.4" y="262" width="6.8" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="276.2" y="262" width="6.8" height="22"><title>Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="282.9" y="262" width="6.8" height="22"><title>Run azure/setup-helm@v5 · 1s</title></rect>
+<rect class="hit" x="289.7" y="262" width="27" height="22"><title>Run python -m pip install --upgrade pip · 4s</title></rect>
+<rect class="hit" x="316.7" y="262" width="114.8" height="22"><title>Run pip install -e ".[dev]" · 17s</title></rect>
+<rect class="hit" x="431.4" y="262" width="27" height="22"><title>Run pytest · 4s</title></rect>
+<rect class="hit" x="458.4" y="262" width="6.8" height="22"><title>Post Run actions/checkout@v7 · 1s</title></rect>
+<rect class="bg" x="481.7" y="266" width="27.8" height="15"/>
+<text class="small halo" x="484.7" y="277"><tspan class="t2 num">32s</tspan></text>
+</g>
+<g><title>test (ubuntu-latest, 3.12) · success · waited 2s, ran 23s · 57s of slack</title>
+<text class="t2" x="24" y="303">test (ubuntu-latest, 3.12)</text>
+<path class="wait-other" d="M243.4 299H254.9"/>
+<rect class="other" x="255.9" y="292" width="155.3" height="14" rx="3"/>
+<rect class="gap" x="275.2" y="292" width="2" height="14"/>
+<rect class="gap" x="281.9" y="292" width="2" height="14"/>
+<rect class="gap" x="288.7" y="292" width="2" height="14"/>
+<rect class="gap" x="295.4" y="292" width="2" height="14"/>
+<rect class="gap" x="376.4" y="292" width="2" height="14"/>
+<rect class="gap" x="389.9" y="292" width="2" height="14"/>
+<rect class="hit" x="262.7" y="288" width="13.5" height="22"><title>Set up job · 2s</title></rect>
+<rect class="hit" x="276.2" y="288" width="6.8" height="22"><title>Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="282.9" y="288" width="6.8" height="22"><title>Run azure/setup-helm@v5 · 1s</title></rect>
+<rect class="hit" x="289.7" y="288" width="6.8" height="22"><title>Run python -m pip install --upgrade pip · 1s</title></rect>
+<rect class="hit" x="296.4" y="288" width="81" height="22"><title>Run pip install -e ".[dev]" · 12s</title></rect>
+<rect class="hit" x="377.4" y="288" width="13.5" height="22"><title>Run pytest · 2s</title></rect>
+<rect class="hit" x="390.9" y="288" width="6.8" height="22"><title>Post Run actions/setup-python@v7 · 1s</title></rect>
+<rect class="bg" x="414.2" y="292" width="27.8" height="15"/>
+<text class="small halo" x="417.2" y="303"><tspan class="t2 num">23s</tspan></text>
+</g>
+<g><title>test (ubuntu-latest, 3.13) · success · waited 3s, ran 33s · 46s of slack</title>
+<text class="t2" x="24" y="329">test (ubuntu-latest, 3.13)</text>
+<path class="wait-other" d="M243.4 325H261.7"/>
+<rect class="other" x="262.7" y="318" width="222.8" height="14" rx="3"/>
+<rect class="gap" x="275.2" y="318" width="2" height="14"/>
+<rect class="gap" x="281.9" y="318" width="2" height="14"/>
+<rect class="gap" x="288.7" y="318" width="2" height="14"/>
+<rect class="gap" x="315.7" y="318" width="2" height="14"/>
+<rect class="gap" x="430.4" y="318" width="2" height="14"/>
+<rect class="hit" x="269.4" y="314" width="6.8" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="276.2" y="314" width="6.8" height="22"><title>Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="282.9" y="314" width="6.8" height="22"><title>Run azure/setup-helm@v5 · 1s</title></rect>
+<rect class="hit" x="289.7" y="314" width="27" height="22"><title>Run python -m pip install --upgrade pip · 4s</title></rect>
+<rect class="hit" x="316.7" y="314" width="114.8" height="22"><title>Run pip install -e ".[dev]" · 17s</title></rect>
+<rect class="hit" x="431.4" y="314" width="33.8" height="22"><title>Run pytest · 5s</title></rect>
+<rect class="bg" x="488.4" y="318" width="27.8" height="15"/>
+<text class="small halo" x="491.4" y="329"><tspan class="t2 num">33s</tspan></text>
+</g>
+<g><title>test (ubuntu-latest, 3.14) · success · waited 3s, ran 36s · 43s of slack</title>
+<text class="t2" x="24" y="355">test (ubuntu-latest, 3.14)</text>
+<path class="wait-other" d="M243.4 351H261.7"/>
+<rect class="other" x="262.7" y="344" width="243" height="14" rx="3"/>
+<rect class="gap" x="275.2" y="344" width="2" height="14"/>
+<rect class="gap" x="281.9" y="344" width="2" height="14"/>
+<rect class="gap" x="288.7" y="344" width="2" height="14"/>
+<rect class="gap" x="322.4" y="344" width="2" height="14"/>
+<rect class="gap" x="443.9" y="344" width="2" height="14"/>
+<rect class="hit" x="269.4" y="340" width="6.8" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="276.2" y="340" width="6.8" height="22"><title>Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="282.9" y="340" width="6.8" height="22"><title>Run azure/setup-helm@v5 · 1s</title></rect>
+<rect class="hit" x="289.7" y="340" width="33.8" height="22"><title>Run python -m pip install --upgrade pip · 5s</title></rect>
+<rect class="hit" x="323.4" y="340" width="121.5" height="22"><title>Run pip install -e ".[dev]" · 18s</title></rect>
+<rect class="hit" x="444.9" y="340" width="40.5" height="22"><title>Run pytest · 6s</title></rect>
+<rect class="bg" x="508.7" y="344" width="27.8" height="15"/>
+<text class="small halo" x="511.7" y="355"><tspan class="t2 num">36s</tspan></text>
+</g>
+<g><title>test (windows-latest, 3.11) · success · waited 2s, ran 1m 01s · 19s of slack</title>
+<text class="t2" x="24" y="381">test (windows-latest, 3.11)</text>
+<path class="wait-other" d="M243.4 377H254.9"/>
+<rect class="other" x="255.9" y="370" width="411.8" height="14" rx="3"/>
+<rect class="gap" x="268.4" y="370" width="2" height="14"/>
+<rect class="gap" x="302.2" y="370" width="2" height="14"/>
+<rect class="gap" x="322.4" y="370" width="2" height="14"/>
+<rect class="gap" x="369.7" y="370" width="2" height="14"/>
+<rect class="gap" x="565.5" y="370" width="2" height="14"/>
+<rect class="gap" x="639.7" y="370" width="2" height="14"/>
+<rect class="hit" x="262.7" y="366" width="6.8" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="269.4" y="366" width="33.8" height="22"><title>Run actions/checkout@v7 · 5s</title></rect>
+<rect class="hit" x="303.2" y="366" width="20.3" height="22"><title>Run azure/setup-helm@v5 · 3s</title></rect>
+<rect class="hit" x="323.4" y="366" width="47.3" height="22"><title>Run python -m pip install --upgrade pip · 7s</title></rect>
+<rect class="hit" x="370.7" y="366" width="195.8" height="22"><title>Run pip install -e ".[dev]" · 29s</title></rect>
+<rect class="hit" x="566.5" y="366" width="74.3" height="22"><title>Run pytest · 11s</title></rect>
+<rect class="hit" x="640.7" y="366" width="13.5" height="22"><title>Post Run actions/checkout@v7 · 2s</title></rect>
+<rect class="bg" x="670.7" y="370" width="47.6" height="15"/>
+<text class="small halo" x="673.7" y="381"><tspan class="t2 num">1m 01s</tspan></text>
+</g>
+<g><title>test (windows-latest, 3.12) · success · waited 2s, ran 1m 02s · 18s of slack</title>
+<text class="t2" x="24" y="407">test (windows-latest, 3.12)</text>
+<path class="wait-other" d="M243.4 403H254.9"/>
+<rect class="other" x="255.9" y="396" width="418.6" height="14" rx="3"/>
+<rect class="gap" x="268.4" y="396" width="2" height="14"/>
+<rect class="gap" x="302.2" y="396" width="2" height="14"/>
+<rect class="gap" x="335.9" y="396" width="2" height="14"/>
+<rect class="gap" x="383.2" y="396" width="2" height="14"/>
+<rect class="gap" x="572.2" y="396" width="2" height="14"/>
+<rect class="gap" x="646.5" y="396" width="2" height="14"/>
+<rect class="hit" x="262.7" y="392" width="6.8" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="269.4" y="392" width="33.8" height="22"><title>Run actions/checkout@v7 · 5s</title></rect>
+<rect class="hit" x="303.2" y="392" width="33.8" height="22"><title>Run azure/setup-helm@v5 · 5s</title></rect>
+<rect class="hit" x="336.9" y="392" width="47.3" height="22"><title>Run python -m pip install --upgrade pip · 7s</title></rect>
+<rect class="hit" x="384.2" y="392" width="189" height="22"><title>Run pip install -e ".[dev]" · 28s</title></rect>
+<rect class="hit" x="573.2" y="392" width="74.3" height="22"><title>Run pytest · 11s</title></rect>
+<rect class="hit" x="647.5" y="392" width="13.5" height="22"><title>Post Run actions/checkout@v7 · 2s</title></rect>
+<rect class="bg" x="677.5" y="396" width="47.6" height="15"/>
+<text class="small halo" x="680.5" y="407"><tspan class="t2 num">1m 02s</tspan></text>
+</g>
+<g><title>test (windows-latest, 3.13) · success · waited 2s, ran 1m 00s · 20s of slack</title>
+<text class="t2" x="24" y="433">test (windows-latest, 3.13)</text>
+<path class="wait-other" d="M243.4 429H254.9"/>
+<rect class="other" x="255.9" y="422" width="405.1" height="14" rx="3"/>
+<rect class="gap" x="268.4" y="422" width="2" height="14"/>
+<rect class="gap" x="295.4" y="422" width="2" height="14"/>
+<rect class="gap" x="322.4" y="422" width="2" height="14"/>
+<rect class="gap" x="376.4" y="422" width="2" height="14"/>
+<rect class="gap" x="565.5" y="422" width="2" height="14"/>
+<rect class="gap" x="639.7" y="422" width="2" height="14"/>
+<rect class="hit" x="262.7" y="418" width="6.8" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="269.4" y="418" width="27" height="22"><title>Run actions/checkout@v7 · 4s</title></rect>
+<rect class="hit" x="296.4" y="418" width="27" height="22"><title>Run azure/setup-helm@v5 · 4s</title></rect>
+<rect class="hit" x="323.4" y="418" width="54" height="22"><title>Run python -m pip install --upgrade pip · 8s</title></rect>
+<rect class="hit" x="377.4" y="418" width="189" height="22"><title>Run pip install -e ".[dev]" · 28s</title></rect>
+<rect class="hit" x="566.5" y="418" width="74.3" height="22"><title>Run pytest · 11s</title></rect>
+<rect class="hit" x="640.7" y="418" width="13.5" height="22"><title>Post Run actions/checkout@v7 · 2s</title></rect>
+<rect class="bg" x="664" y="422" width="47.6" height="15"/>
+<text class="small halo" x="667" y="433"><tspan class="t2 num">1m 00s</tspan></text>
+</g>
+<g><title>test (windows-latest, 3.14) · success · waited 2s, ran 1m 18s · 2s of slack</title>
+<text class="t2" x="24" y="459">test (windows-latest, 3.14)</text>
+<path class="wait-other" d="M243.4 455H254.9"/>
+<rect class="other" x="255.9" y="448" width="526.6" height="14" rx="3"/>
+<rect class="gap" x="268.4" y="448" width="2" height="14"/>
+<rect class="gap" x="308.9" y="448" width="2" height="14"/>
+<rect class="gap" x="342.7" y="448" width="2" height="14"/>
+<rect class="gap" x="410.2" y="448" width="2" height="14"/>
+<rect class="gap" x="660" y="448" width="2" height="14"/>
+<rect class="gap" x="754.5" y="448" width="2" height="14"/>
+<rect class="hit" x="262.7" y="444" width="6.8" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="269.4" y="444" width="40.5" height="22"><title>Run actions/checkout@v7 · 6s</title></rect>
+<rect class="hit" x="309.9" y="444" width="33.8" height="22"><title>Run azure/setup-helm@v5 · 5s</title></rect>
+<rect class="hit" x="343.7" y="444" width="67.5" height="22"><title>Run python -m pip install --upgrade pip · 10s</title></rect>
+<rect class="hit" x="411.2" y="444" width="249.8" height="22"><title>Run pip install -e ".[dev]" · 37s</title></rect>
+<rect class="hit" x="661" y="444" width="94.5" height="22"><title>Run pytest · 14s</title></rect>
+<rect class="hit" x="755.5" y="444" width="20.3" height="22"><title>Post Run actions/checkout@v7 · 3s</title></rect>
+<rect class="bg" x="785.5" y="448" width="47.6" height="15"/>
+<text class="small halo" x="788.5" y="459"><tspan class="t2 num">1m 18s</tspan></text>
+</g>
+</svg>
