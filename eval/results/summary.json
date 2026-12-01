@@ -1,0 +1,80 @@
+{
+ "runs": 101,
+ "repos": 12,
+ "runs_per_repo": {
+  "contextlab": 4,
+  "evalboard": 6,
+  "grounded": 7,
+  "helmdrift": 4,
+  "hookline": 4,
+  "llm-router": 5,
+  "mohsinaliwork686-rgb.github.io": 35,
+  "promptlint": 4,
+  "ragsweep": 7,
+  "redflag": 5,
+  "rotadesk": 11,
+  "semcache": 9
+ },
+ "runs_with_needs": 45,
+ "runs_with_warnings": 0,
+ "median_wall_seconds": 104.0,
+ "longest_wall_seconds": 365.0,
+ "median_share": 0.938,
+ "ties_at_end": 1,
+ "mostly_waiting": [
+  "contextlab #4",
+  "helmdrift #4",
+  "llm-router #5",
+  "promptlint #1",
+  "promptlint #4",
+  "ragsweep #7",
+  "redflag #5",
+  "rotadesk #10"
+ ],
+ "burst": {
+  "window": [
+   "2026-11-29T09:53:00Z",
+   "2026-11-29T09:54:00Z"
+  ],
+  "runs": [
+   "contextlab #4",
+   "grounded #7",
+   "helmdrift #4",
+   "hookline #4",
+   "llm-router #5",
+   "promptlint #4",
+   "ragsweep #7",
+   "redflag #4",
+   "redflag #5",
+   "rotadesk #11",
+   "semcache #9"
+  ],
+  "mostly_waiting": 6,
+  "median_path_waiting": 82.0,
+  "median_path_waiting_other_runs": 6.0,
+  "longest_path_waiting": 151.0
+ },
+ "straight_chains": {
+  "runs": 36,
+  "longest_job_on_path": 36,
+  "longest_job_saves_nothing": 0,
+  "longest_job_saves_under_half": 0,
+  "median_longest_job_saving_share": 1.0,
+  "longest_job_is_best": 36,
+  "best_is_a_whole_matrix_job": 0,
+  "median_saving_whole_matrix_job": null,
+  "median_saving_longest_leg_in_those_runs": null
+ },
+ "parallel_runs": {
+  "runs": 65,
+  "longest_job_on_path": 54,
+  "longest_job_saves_nothing": 11,
+  "longest_job_saves_under_half": 65,
+  "median_longest_job_saving_share": 0.0889,
+  "longest_job_is_best": 17,
+  "best_is_a_whole_matrix_job": 38,
+  "median_saving_whole_matrix_job": 39.5,
+  "median_saving_longest_leg_in_those_runs": 5.0
+ },
+ "errors": []
+}

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="274" viewBox="0 0 960 274" role="img" aria-labelledby="t d">
+<title id="t">mohsinaliwork686-rgb/rotadesk · ci #10</title>
+<desc id="d">6m 05s across 5 jobs · critical path 1m 01s running (17%) + 5m 04s waiting. Critical path: build and test (macos-latest) (1m 01s). Speeding up build and test (macos-latest) would save up to 1m 01s.</desc>
+<style>text{font-family:system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;font-size:12px}.num{font-variant-numeric:tabular-nums}.title{font-size:16px;font-weight:600}.sub{font-size:13px}.small{font-size:11px}.strong{font-weight:600}.hit{fill:transparent}.grid,.axis,.link{stroke-width:1;fill:none}.wait-crit,.wait-other{stroke-width:2;stroke-linecap:round;fill:none}.halo{stroke-width:4px;stroke-linejoin:round;paint-order:stroke}.bg{fill:#ffffff}.t1{fill:#191919}.t2{fill:#666666}.grid{stroke:#e7e7e7}.axis{stroke:#c2c2c2}.crit{fill:#257de0}.other{fill:#c2c2c2}.wait-crit{stroke:#257de0}.wait-other{stroke:#666666}.halo{stroke:#ffffff}.gap{fill:#ffffff}.link{stroke:#666666}.inside{fill:#ffffff}.bad{fill:#dc3c3d}@media (prefers-color-scheme: dark){.bg{fill:#191919}.t1{fill:#efefef}.t2{fill:#9c9c9c}.grid{stroke:#303030}.axis{stroke:#474747}.crit{fill:#338ced}.other{fill:#474747}.wait-crit{stroke:#338ced}.wait-other{stroke:#9c9c9c}.halo{stroke:#191919}.gap{fill:#191919}.link{stroke:#9c9c9c}.inside{fill:#ffffff}.bad{fill:#dc3c3d}}</style>
+<rect class="bg" x="0" y="0" width="960" height="274"/>
+<text class="t1 title" x="24" y="34">mohsinaliwork686-rgb/rotadesk · ci #10</text>
+<text class="t2 sub" x="24" y="56">6m 05s across 5 jobs · critical path 1m 01s running (17%) + 5m 04s waiting</text>
+<rect class="crit" x="24" y="70" width="12" height="12" rx="3"/>
+<text class="t2" x="42" y="80">Critical path</text>
+<rect class="other" x="157.6" y="70" width="12" height="12" rx="3"/>
+<text class="t2" x="175.6" y="80">Other jobs</text>
+<path class="wait-other" d="M270.6 76H280.6"/>
+<text class="t2" x="287.6" y="80">Waiting to start</text>
+<line class="grid" x1="271.2" y1="98" x2="271.2" y2="234"/>
+<text class="t2 small num" x="271.2" y="252" text-anchor="middle">0</text>
+<line class="grid" x1="357.5" y1="98" x2="357.5" y2="234"/>
+<text class="t2 small num" x="357.5" y="252" text-anchor="middle">1m</text>
+<line class="grid" x1="443.7" y1="98" x2="443.7" y2="234"/>
+<text class="t2 small num" x="443.7" y="252" text-anchor="middle">2m</text>
+<line class="grid" x1="530" y1="98" x2="530" y2="234"/>
+<text class="t2 small num" x="530" y="252" text-anchor="middle">3m</text>
+<line class="grid" x1="616.3" y1="98" x2="616.3" y2="234"/>
+<text class="t2 small num" x="616.3" y="252" text-anchor="middle">4m</text>
+<line class="grid" x1="702.5" y1="98" x2="702.5" y2="234"/>
+<text class="t2 small num" x="702.5" y="252" text-anchor="middle">5m</text>
+<line class="grid" x1="788.8" y1="98" x2="788.8" y2="234"/>
+<text class="t2 small num" x="788.8" y="252" text-anchor="middle">6m</text>
+<line class="axis" x1="271.2" y1="234" x2="796" y2="234"/>
+<g><title>build and test (macos-latest) · success · waited 5m 04s, ran 1m 01s · on the critical path</title>
+<text class="t1 strong" x="24" y="121">build and test (macos-latest)</text>
+<path class="wait-crit" d="M272.2 117H707.3"/>
+<rect class="crit" x="708.3" y="110" width="87.7" height="14" rx="3"/>
+<rect class="gap" x="717.4" y="110" width="2" height="14"/>
+<rect class="gap" x="747.6" y="110" width="2" height="14"/>
+<rect class="gap" x="770.6" y="110" width="2" height="14"/>
+<rect class="gap" x="786.4" y="110" width="2" height="14"/>
+<rect class="hit" x="709.7" y="106" width="2.9" height="22"><title>Set up job · 2s</title></rect>
+<rect class="hit" x="712.6" y="106" width="5.8" height="22"><title>Run actions/checkout@v7 · 4s</title></rect>
+<rect class="hit" x="718.4" y="106" width="30.2" height="22"><title>Run actions/setup-dotnet@v6 · 21s</title></rect>
+<rect class="hit" x="748.6" y="106" width="23" height="22"><title>Run dotnet restore Rotadesk.slnx · 16s</title></rect>
+<rect class="hit" x="771.6" y="106" width="15.8" height="22"><title>Run dotnet build Rotadesk.slnx --configuration Release --no-restore · 11s</title></rect>
+<rect class="hit" x="787.4" y="106" width="2.9" height="22"><title>test the domain · 2s</title></rect>
+<rect class="hit" x="790.2" y="106" width="1.4" height="22"><title>Post Run actions/setup-dotnet@v6 · 1s</title></rect>
+<rect class="hit" x="791.7" y="106" width="1.4" height="22"><title>Complete job · 1s</title></rect>
+<rect class="bg" x="799" y="110" width="47.6" height="15"/>
+<text class="small halo" x="802" y="121"><tspan class="t1 num">1m 01s</tspan></text>
+</g>
+<g><title>build and test (ubuntu-latest) · success · waited 3s, ran 1m 29s · 4m 33s of slack</title>
+<text class="t2" x="24" y="147">build and test (ubuntu-latest)</text>
+<path class="wait-other" d="M272.2 143H274.5"/>
+<rect class="other" x="275.5" y="136" width="128" height="14" rx="3"/>
+<rect class="gap" x="291.8" y="136" width="2" height="14"/>
+<rect class="gap" x="329.2" y="136" width="2" height="14"/>
+<rect class="gap" x="347.8" y="136" width="2" height="14"/>
+<rect class="hit" x="275.5" y="132" width="1.4" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="277" y="132" width="1.4" height="22"><title>Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="278.4" y="132" width="14.4" height="22"><title>Run dotnet restore Rotadesk.slnx · 10s</title></rect>
+<rect class="hit" x="292.8" y="132" width="37.4" height="22"><title>check formatting · 26s</title></rect>
+<rect class="hit" x="330.2" y="132" width="18.7" height="22"><title>Run dotnet build Rotadesk.slnx --configuration Release --no-restore · 13s</title></rect>
+<rect class="hit" x="348.8" y="132" width="53.2" height="22"><title>test everything, with PostgreSQL in Docker · 37s</title></rect>
+<rect class="bg" x="406.5" y="136" width="47.6" height="15"/>
+<text class="small halo" x="409.5" y="147"><tspan class="t2 num">1m 29s</tspan></text>
+</g>
+<g><title>build and test (windows-latest) · success · waited 3s, ran 1m 34s · 4m 28s of slack</title>
+<text class="t2" x="24" y="173">build and test (windows-latest)</text>
+<path class="wait-other" d="M272.2 169H274.5"/>
+<rect class="other" x="275.5" y="162" width="135.2" height="14" rx="3"/>
+<rect class="gap" x="286" y="162" width="2" height="14"/>
+<rect class="gap" x="330.6" y="162" width="2" height="14"/>
+<rect class="gap" x="378" y="162" width="2" height="14"/>
+<rect class="gap" x="398.2" y="162" width="2" height="14"/>
+<rect class="hit" x="277" y="158" width="1.4" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="278.4" y="158" width="8.6" height="22"><title>Run actions/checkout@v7 · 6s</title></rect>
+<rect class="hit" x="287" y="158" width="44.6" height="22"><title>Run actions/setup-dotnet@v6 · 31s</title></rect>
+<rect class="hit" x="331.6" y="158" width="47.4" height="22"><title>Run dotnet restore Rotadesk.slnx · 33s</title></rect>
+<rect class="hit" x="379" y="158" width="20.1" height="22"><title>Run dotnet build Rotadesk.slnx --configuration Release --no-restore · 14s</title></rect>
+<rect class="hit" x="399.2" y="158" width="4.3" height="22"><title>test the domain · 3s</title></rect>
+<rect class="hit" x="403.5" y="158" width="4.3" height="22"><title>Post Run actions/checkout@v7 · 3s</title></rect>
+<rect class="bg" x="413.7" y="162" width="47.6" height="15"/>
+<text class="small halo" x="416.7" y="173"><tspan class="t2 num">1m 34s</tspan></text>
+</g>
+<g><title>docker image · success · waited 3s, ran 1m 27s · 4m 35s of slack</title>
+<text class="t2" x="24" y="199">docker image</text>
+<path class="wait-other" d="M272.2 195H274.5"/>
+<rect class="other" x="275.5" y="188" width="125.1" height="14" rx="3"/>
+<rect class="hit" x="275.5" y="184" width="1.4" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="277" y="184" width="120.8" height="22"><title>Run docker build --tag rotadesk:ci . · 1m 24s</title></rect>
+<rect class="bg" x="403.6" y="188" width="47.6" height="15"/>
+<text class="small halo" x="406.6" y="199"><tspan class="t2 num">1m 27s</tspan></text>
+</g>
+<g><title>web app · success · waited 3s, ran 1m 24s · 4m 38s of slack</title>
+<text class="t2" x="24" y="225">web app</text>
+<path class="wait-other" d="M272.2 221H274.5"/>
+<rect class="other" x="275.5" y="214" width="120.8" height="14" rx="3"/>
+<rect class="gap" x="283.1" y="214" width="2" height="14"/>
+<rect class="gap" x="379.5" y="214" width="2" height="14"/>
+<rect class="gap" x="386.7" y="214" width="2" height="14"/>
+<rect class="hit" x="277" y="210" width="1.4" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="278.4" y="210" width="1.4" height="22"><title>Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="279.8" y="210" width="4.3" height="22"><title>Run actions/setup-node@v7 · 3s</title></rect>
+<rect class="hit" x="284.1" y="210" width="96.3" height="22"><title>Run npm ci · 1m 07s</title></rect>
+<rect class="hit" x="380.5" y="210" width="4.3" height="22"><title>Run npm run lint · 3s</title></rect>
+<rect class="hit" x="384.8" y="210" width="2.9" height="22"><title>Run npm test · 2s</title></rect>
+<rect class="hit" x="387.7" y="210" width="5.8" height="22"><title>Run npm run build · 4s</title></rect>
+<rect class="bg" x="399.3" y="214" width="47.6" height="15"/>
+<text class="small halo" x="402.3" y="225"><tspan class="t2 num">1m 24s</tspan></text>
+</g>
+</svg>

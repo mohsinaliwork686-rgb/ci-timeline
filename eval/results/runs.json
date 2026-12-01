@@ -1,0 +1,3480 @@
+[
+ {
+  "repo": "contextlab",
+  "run_id": 37918124754,
+  "number": 1,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-09T10:31:26Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/contextlab/actions/runs/37918124754",
+  "jobs": 8,
+  "has_needs": true,
+  "max_parallel": 7,
+  "dependencies": "workflow",
+  "wall": 150.0,
+  "path": [
+   "check (windows-latest, 22)",
+   "deploy"
+  ],
+  "path_running": 143.0,
+  "path_waiting": 7.0,
+  "share": 0.9533,
+  "tie_at_end": false,
+  "best": {
+   "label": "deploy",
+   "saves": 58.0,
+   "then": null,
+   "run": 58.0
+  },
+  "longest_job": {
+   "name": "check (windows-latest, 22)",
+   "running": 85.0,
+   "on_path": true,
+   "saves_if_instant": 3.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "contextlab",
+  "run_id": 42818038576,
+  "number": 2,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-10T12:42:26Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/contextlab/actions/runs/42818038576",
+  "jobs": 8,
+  "has_needs": true,
+  "max_parallel": 7,
+  "dependencies": "workflow",
+  "wall": 141.0,
+  "path": [
+   "check (windows-latest, 22)",
+   "deploy"
+  ],
+  "path_running": 133.0,
+  "path_waiting": 8.0,
+  "share": 0.9433,
+  "tie_at_end": false,
+  "best": {
+   "label": "deploy",
+   "saves": 32.0,
+   "then": null,
+   "run": 32.0
+  },
+  "longest_job": {
+   "name": "check (windows-latest, 22)",
+   "running": 101.0,
+   "on_path": true,
+   "saves_if_instant": 4.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "contextlab",
+  "run_id": 42821173351,
+  "number": 3,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-10T13:04:20Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/contextlab/actions/runs/42821173351",
+  "jobs": 8,
+  "has_needs": true,
+  "max_parallel": 7,
+  "dependencies": "workflow",
+  "wall": 111.0,
+  "path": [
+   "check (windows-latest, 20)",
+   "deploy"
+  ],
+  "path_running": 102.0,
+  "path_waiting": 9.0,
+  "share": 0.9189,
+  "tie_at_end": false,
+  "best": {
+   "label": "deploy",
+   "saves": 31.0,
+   "then": null,
+   "run": 31.0
+  },
+  "longest_job": {
+   "name": "check (windows-latest, 22)",
+   "running": 71.0,
+   "on_path": false,
+   "saves_if_instant": 0.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "contextlab",
+  "run_id": 46249628481,
+  "number": 4,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-29T09:53:48Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/contextlab/actions/runs/46249628481",
+  "jobs": 8,
+  "has_needs": true,
+  "max_parallel": 5,
+  "dependencies": "workflow",
+  "wall": 196.0,
+  "path": [
+   "check (macos-latest, 20)",
+   "deploy"
+  ],
+  "path_running": 92.0,
+  "path_waiting": 104.0,
+  "share": 0.4694,
+  "tie_at_end": false,
+  "best": {
+   "label": "check (all 6 jobs)",
+   "saves": 57.0,
+   "then": null,
+   "run": 295.0
+  },
+  "longest_job": {
+   "name": "check (windows-latest, 20)",
+   "running": 67.0,
+   "on_path": false,
+   "saves_if_instant": 0.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "evalboard",
+  "run_id": 40866368690,
+  "number": 1,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-29T11:34:01Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/evalboard/actions/runs/40866368690",
+  "jobs": 8,
+  "has_needs": true,
+  "max_parallel": 7,
+  "dependencies": "workflow",
+  "wall": 123.0,
+  "path": [
+   "check (windows-latest, 20)",
+   "deploy"
+  ],
+  "path_running": 117.0,
+  "path_waiting": 6.0,
+  "share": 0.9512,
+  "tie_at_end": false,
+  "best": {
+   "label": "deploy",
+   "saves": 36.0,
+   "then": null,
+   "run": 36.0
+  },
+  "longest_job": {
+   "name": "check (windows-latest, 20)",
+   "running": 81.0,
+   "on_path": true,
+   "saves_if_instant": 3.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "evalboard",
+  "run_id": 40866747815,
+  "number": 2,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-29T11:36:57Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/evalboard/actions/runs/40866747815",
+  "jobs": 8,
+  "has_needs": true,
+  "max_parallel": 7,
+  "dependencies": "workflow",
+  "wall": 134.0,
+  "path": [
+   "check (windows-latest, 22)",
+   "deploy"
+  ],
+  "path_running": 128.0,
+  "path_waiting": 6.0,
+  "share": 0.9552,
+  "tie_at_end": false,
+  "best": {
+   "label": "deploy",
+   "saves": 43.0,
+   "then": null,
+   "run": 43.0
+  },
+  "longest_job": {
+   "name": "check (windows-latest, 22)",
+   "running": 85.0,
+   "on_path": true,
+   "saves_if_instant": 14.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "evalboard",
+  "run_id": 41046203771,
+  "number": 3,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-30T11:10:52Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/evalboard/actions/runs/41046203771",
+  "jobs": 8,
+  "has_needs": true,
+  "max_parallel": 7,
+  "dependencies": "workflow",
+  "wall": 135.0,
+  "path": [
+   "check (windows-latest, 22)",
+   "deploy"
+  ],
+  "path_running": 129.0,
+  "path_waiting": 6.0,
+  "share": 0.9556,
+  "tie_at_end": false,
+  "best": {
+   "label": "deploy",
+   "saves": 41.0,
+   "then": null,
+   "run": 41.0
+  },
+  "longest_job": {
+   "name": "check (windows-latest, 22)",
+   "running": 88.0,
+   "on_path": true,
+   "saves_if_instant": 11.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "evalboard",
+  "run_id": 42818047660,
+  "number": 4,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-10T12:42:30Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/evalboard/actions/runs/42818047660",
+  "jobs": 8,
+  "has_needs": true,
+  "max_parallel": 7,
+  "dependencies": "workflow",
+  "wall": 175.0,
+  "path": [
+   "check (macos-latest, 20)",
+   "deploy"
+  ],
+  "path_running": 166.0,
+  "path_waiting": 9.0,
+  "share": 0.9486,
+  "tie_at_end": false,
+  "best": {
+   "label": "deploy",
+   "saves": 50.0,
+   "then": null,
+   "run": 50.0
+  },
+  "longest_job": {
+   "name": "check (macos-latest, 20)",
+   "running": 116.0,
+   "on_path": true,
+   "saves_if_instant": 19.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "evalboard",
+  "run_id": 42821183414,
+  "number": 5,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-10T13:04:24Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/evalboard/actions/runs/42821183414",
+  "jobs": 8,
+  "has_needs": true,
+  "max_parallel": 7,
+  "dependencies": "workflow",
+  "wall": 110.0,
+  "path": [
+   "check (windows-latest, 20)",
+   "deploy"
+  ],
+  "path_running": 103.0,
+  "path_waiting": 7.0,
+  "share": 0.9364,
+  "tie_at_end": false,
+  "best": {
+   "label": "deploy",
+   "saves": 41.0,
+   "then": null,
+   "run": 41.0
+  },
+  "longest_job": {
+   "name": "check (windows-latest, 20)",
+   "running": 62.0,
+   "on_path": true,
+   "saves_if_instant": 2.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "evalboard",
+  "run_id": 46249612290,
+  "number": 6,
+  "attempt": 4,
+  "outcome": "success",
+  "created_at": "2026-11-29T09:53:35Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290",
+  "jobs": 1,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 55.0,
+  "path": [
+   "deploy"
+  ],
+  "path_running": 48.0,
+  "path_waiting": 7.0,
+  "share": 0.8727,
+  "tie_at_end": false,
+  "best": {
+   "label": "deploy",
+   "saves": 48.0,
+   "then": null,
+   "run": 48.0
+  },
+  "longest_job": {
+   "name": "deploy",
+   "running": 48.0,
+   "on_path": true,
+   "saves_if_instant": 48.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "grounded",
+  "run_id": 45162150062,
+  "number": 1,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-23T11:06:43Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/grounded/actions/runs/45162150062",
+  "jobs": 4,
+  "has_needs": false,
+  "max_parallel": 4,
+  "dependencies": "workflow",
+  "wall": 26.0,
+  "path": [
+   "test (3.13)"
+  ],
+  "path_running": 23.0,
+  "path_waiting": 3.0,
+  "share": 0.8846,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (all 3 jobs)",
+   "saves": 6.0,
+   "then": "lint",
+   "run": 61.0
+  },
+  "longest_job": {
+   "name": "test (3.13)",
+   "running": 23.0,
+   "on_path": true,
+   "saves_if_instant": 2.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "grounded",
+  "run_id": 45585485048,
+  "number": 2,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-25T09:26:52Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/grounded/actions/runs/45585485048",
+  "jobs": 5,
+  "has_needs": false,
+  "max_parallel": 5,
+  "dependencies": "workflow",
+  "wall": 42.0,
+  "path": [
+   "lint"
+  ],
+  "path_running": 39.0,
+  "path_waiting": 3.0,
+  "share": 0.9286,
+  "tie_at_end": false,
+  "best": {
+   "label": "lint",
+   "saves": 1.0,
+   "then": "test (3.14)",
+   "run": 39.0
+  },
+  "longest_job": {
+   "name": "lint",
+   "running": 39.0,
+   "on_path": true,
+   "saves_if_instant": 1.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "grounded",
+  "run_id": 45587778390,
+  "number": 3,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-25T09:41:21Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/grounded/actions/runs/45587778390",
+  "jobs": 5,
+  "has_needs": false,
+  "max_parallel": 5,
+  "dependencies": "workflow",
+  "wall": 47.0,
+  "path": [
+   "test (3.14)"
+  ],
+  "path_running": 44.0,
+  "path_waiting": 3.0,
+  "share": 0.9362,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (3.14)",
+   "saves": 7.0,
+   "then": "lint",
+   "run": 44.0
+  },
+  "longest_job": {
+   "name": "test (3.14)",
+   "running": 44.0,
+   "on_path": true,
+   "saves_if_instant": 7.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "grounded",
+  "run_id": 45775904612,
+  "number": 4,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-26T07:31:04Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/grounded/actions/runs/45775904612",
+  "jobs": 6,
+  "has_needs": false,
+  "max_parallel": 6,
+  "dependencies": "workflow",
+  "wall": 42.0,
+  "path": [
+   "test (3.14)"
+  ],
+  "path_running": 39.0,
+  "path_waiting": 3.0,
+  "share": 0.9286,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (3.14)",
+   "saves": 2.0,
+   "then": "web",
+   "run": 39.0
+  },
+  "longest_job": {
+   "name": "test (3.14)",
+   "running": 39.0,
+   "on_path": true,
+   "saves_if_instant": 2.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "grounded",
+  "run_id": 45789021498,
+  "number": 5,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-26T09:07:15Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/grounded/actions/runs/45789021498",
+  "jobs": 6,
+  "has_needs": false,
+  "max_parallel": 6,
+  "dependencies": "workflow",
+  "wall": 50.0,
+  "path": [
+   "test (3.12)"
+  ],
+  "path_running": 47.0,
+  "path_waiting": 3.0,
+  "share": 0.94,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (all 3 jobs)",
+   "saves": 15.0,
+   "then": "web",
+   "run": 117.0
+  },
+  "longest_job": {
+   "name": "test (3.12)",
+   "running": 47.0,
+   "on_path": true,
+   "saves_if_instant": 12.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "grounded",
+  "run_id": 45959613895,
+  "number": 6,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-27T07:36:23Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/grounded/actions/runs/45959613895",
+  "jobs": 6,
+  "has_needs": false,
+  "max_parallel": 6,
+  "dependencies": "workflow",
+  "wall": 45.0,
+  "path": [
+   "test (3.12)"
+  ],
+  "path_running": 42.0,
+  "path_waiting": 3.0,
+  "share": 0.9333,
+  "tie_at_end": true,
+  "best": {
+   "label": "test (all 3 jobs)",
+   "saves": 3.0,
+   "then": "lint",
+   "run": 116.0
+  },
+  "longest_job": {
+   "name": "test (3.14)",
+   "running": 42.0,
+   "on_path": false,
+   "saves_if_instant": 0.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "grounded",
+  "run_id": 46249591438,
+  "number": 7,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-29T09:53:19Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/grounded/actions/runs/46249591438",
+  "jobs": 6,
+  "has_needs": false,
+  "max_parallel": 6,
+  "dependencies": "workflow",
+  "wall": 44.0,
+  "path": [
+   "test (3.12)"
+  ],
+  "path_running": 41.0,
+  "path_waiting": 3.0,
+  "share": 0.9318,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (all 3 jobs)",
+   "saves": 8.0,
+   "then": "lint",
+   "run": 113.0
+  },
+  "longest_job": {
+   "name": "test (3.12)",
+   "running": 41.0,
+   "on_path": true,
+   "saves_if_instant": 4.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "helmdrift",
+  "run_id": 39759820144,
+  "number": 1,
+  "attempt": 1,
+  "outcome": "failure",
+  "created_at": "2026-10-22T10:00:39Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/helmdrift/actions/runs/39759820144",
+  "jobs": 14,
+  "has_needs": false,
+  "max_parallel": 14,
+  "dependencies": "workflow",
+  "wall": 82.0,
+  "path": [
+   "cluster"
+  ],
+  "path_running": 80.0,
+  "path_waiting": 2.0,
+  "share": 0.9756,
+  "tie_at_end": false,
+  "best": {
+   "label": "cluster",
+   "saves": 2.0,
+   "then": "test (windows-latest, 3.14)",
+   "run": 80.0
+  },
+  "longest_job": {
+   "name": "cluster",
+   "running": 80.0,
+   "on_path": true,
+   "saves_if_instant": 2.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "helmdrift",
+  "run_id": 39760095678,
+  "number": 2,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-22T10:02:42Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/helmdrift/actions/runs/39760095678",
+  "jobs": 14,
+  "has_needs": false,
+  "max_parallel": 14,
+  "dependencies": "workflow",
+  "wall": 93.0,
+  "path": [
+   "test (windows-latest, 3.11)"
+  ],
+  "path_running": 90.0,
+  "path_waiting": 3.0,
+  "share": 0.9677,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (windows-latest, 3.11)",
+   "saves": 8.0,
+   "then": "cluster",
+   "run": 90.0
+  },
+  "longest_job": {
+   "name": "test (windows-latest, 3.11)",
+   "running": 90.0,
+   "on_path": true,
+   "saves_if_instant": 8.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "helmdrift",
+  "run_id": 39760385582,
+  "number": 3,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-22T10:04:57Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/helmdrift/actions/runs/39760385582",
+  "jobs": 14,
+  "has_needs": false,
+  "max_parallel": 14,
+  "dependencies": "workflow",
+  "wall": 103.0,
+  "path": [
+   "cluster"
+  ],
+  "path_running": 99.0,
+  "path_waiting": 4.0,
+  "share": 0.9612,
+  "tie_at_end": false,
+  "best": {
+   "label": "cluster",
+   "saves": 24.0,
+   "then": "test (windows-latest, 3.11)",
+   "run": 99.0
+  },
+  "longest_job": {
+   "name": "cluster",
+   "running": 99.0,
+   "on_path": true,
+   "saves_if_instant": 24.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "helmdrift",
+  "run_id": 46249618197,
+  "number": 4,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-29T09:53:40Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/helmdrift/actions/runs/46249618197",
+  "jobs": 14,
+  "has_needs": false,
+  "max_parallel": 6,
+  "dependencies": "workflow",
+  "wall": 193.0,
+  "path": [
+   "test (macos-latest, 3.13)"
+  ],
+  "path_running": 42.0,
+  "path_waiting": 151.0,
+  "share": 0.2176,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (all 12 jobs)",
+   "saves": 23.0,
+   "then": "cluster",
+   "run": 505.0
+  },
+  "longest_job": {
+   "name": "cluster",
+   "running": 77.0,
+   "on_path": false,
+   "saves_if_instant": 0.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "hookline",
+  "run_id": 44294953904,
+  "number": 1,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-18T11:28:05Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/hookline/actions/runs/44294953904",
+  "jobs": 3,
+  "has_needs": false,
+  "max_parallel": 3,
+  "dependencies": "workflow",
+  "wall": 78.0,
+  "path": [
+   "build and test (windows-latest)"
+  ],
+  "path_running": 75.0,
+  "path_waiting": 3.0,
+  "share": 0.9615,
+  "tie_at_end": false,
+  "best": {
+   "label": "build (all 3 jobs)",
+   "saves": 75.0,
+   "then": null,
+   "run": 187.0
+  },
+  "longest_job": {
+   "name": "build and test (windows-latest)",
+   "running": 75.0,
+   "on_path": true,
+   "saves_if_instant": 5.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "hookline",
+  "run_id": 44495072894,
+  "number": 2,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-19T09:17:37Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/hookline/actions/runs/44495072894",
+  "jobs": 3,
+  "has_needs": false,
+  "max_parallel": 3,
+  "dependencies": "workflow",
+  "wall": 77.0,
+  "path": [
+   "build and test (windows-latest)"
+  ],
+  "path_running": 74.0,
+  "path_waiting": 3.0,
+  "share": 0.961,
+  "tie_at_end": false,
+  "best": {
+   "label": "build (all 3 jobs)",
+   "saves": 74.0,
+   "then": null,
+   "run": 186.0
+  },
+  "longest_job": {
+   "name": "build and test (windows-latest)",
+   "running": 74.0,
+   "on_path": true,
+   "saves_if_instant": 5.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "hookline",
+  "run_id": 44711089230,
+  "number": 3,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-20T09:29:01Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/hookline/actions/runs/44711089230",
+  "jobs": 3,
+  "has_needs": false,
+  "max_parallel": 3,
+  "dependencies": "workflow",
+  "wall": 104.0,
+  "path": [
+   "build and test (ubuntu-latest)"
+  ],
+  "path_running": 102.0,
+  "path_waiting": 2.0,
+  "share": 0.9808,
+  "tie_at_end": false,
+  "best": {
+   "label": "build (all 3 jobs)",
+   "saves": 99.0,
+   "then": null,
+   "run": 228.0
+  },
+  "longest_job": {
+   "name": "build and test (ubuntu-latest)",
+   "running": 102.0,
+   "on_path": true,
+   "saves_if_instant": 30.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "hookline",
+  "run_id": 46249597284,
+  "number": 4,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-29T09:53:24Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/hookline/actions/runs/46249597284",
+  "jobs": 3,
+  "has_needs": false,
+  "max_parallel": 3,
+  "dependencies": "workflow",
+  "wall": 97.0,
+  "path": [
+   "build and test (ubuntu-latest)"
+  ],
+  "path_running": 95.0,
+  "path_waiting": 2.0,
+  "share": 0.9794,
+  "tie_at_end": false,
+  "best": {
+   "label": "build (all 3 jobs)",
+   "saves": 94.0,
+   "then": null,
+   "run": 193.0
+  },
+  "longest_job": {
+   "name": "build and test (ubuntu-latest)",
+   "running": 95.0,
+   "on_path": true,
+   "saves_if_instant": 31.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "llm-router",
+  "run_id": 38892933745,
+  "number": 1,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-16T11:18:45Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/llm-router/actions/runs/38892933745",
+  "jobs": 10,
+  "has_needs": false,
+  "max_parallel": 10,
+  "dependencies": "workflow",
+  "wall": 77.0,
+  "path": [
+   "test-other-os (windows-latest, 3.14)"
+  ],
+  "path_running": 74.0,
+  "path_waiting": 3.0,
+  "share": 0.961,
+  "tie_at_end": false,
+  "best": {
+   "label": "test-other-os (all 4 jobs)",
+   "saves": 35.0,
+   "then": "test (3.14)",
+   "run": 190.0
+  },
+  "longest_job": {
+   "name": "test-other-os (windows-latest, 3.14)",
+   "running": 74.0,
+   "on_path": true,
+   "saves_if_instant": 9.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "llm-router",
+  "run_id": 38893599779,
+  "number": 2,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-16T11:24:46Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/llm-router/actions/runs/38893599779",
+  "jobs": 10,
+  "has_needs": false,
+  "max_parallel": 10,
+  "dependencies": "workflow",
+  "wall": 70.0,
+  "path": [
+   "test-other-os (windows-latest, 3.11)"
+  ],
+  "path_running": 67.0,
+  "path_waiting": 3.0,
+  "share": 0.9571,
+  "tie_at_end": false,
+  "best": {
+   "label": "test-other-os (all 4 jobs)",
+   "saves": 28.0,
+   "then": "test (3.14)",
+   "run": 171.0
+  },
+  "longest_job": {
+   "name": "test-other-os (windows-latest, 3.11)",
+   "running": 67.0,
+   "on_path": true,
+   "saves_if_instant": 10.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "llm-router",
+  "run_id": 42208684217,
+  "number": 3,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-06T11:13:52Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/llm-router/actions/runs/42208684217",
+  "jobs": 10,
+  "has_needs": false,
+  "max_parallel": 10,
+  "dependencies": "workflow",
+  "wall": 75.0,
+  "path": [
+   "test-other-os (windows-latest, 3.14)"
+  ],
+  "path_running": 73.0,
+  "path_waiting": 2.0,
+  "share": 0.9733,
+  "tie_at_end": false,
+  "best": {
+   "label": "test-other-os (all 4 jobs)",
+   "saves": 36.0,
+   "then": "test (3.14)",
+   "run": 206.0
+  },
+  "longest_job": {
+   "name": "test-other-os (windows-latest, 3.14)",
+   "running": 73.0,
+   "on_path": true,
+   "saves_if_instant": 2.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "llm-router",
+  "run_id": 42818276828,
+  "number": 4,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-10T12:44:09Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/llm-router/actions/runs/42818276828",
+  "jobs": 10,
+  "has_needs": false,
+  "max_parallel": 10,
+  "dependencies": "workflow",
+  "wall": 71.0,
+  "path": [
+   "test-other-os (windows-latest, 3.11)"
+  ],
+  "path_running": 69.0,
+  "path_waiting": 2.0,
+  "share": 0.9718,
+  "tie_at_end": false,
+  "best": {
+   "label": "test-other-os (all 4 jobs)",
+   "saves": 28.0,
+   "then": "test (3.14)",
+   "run": 194.0
+  },
+  "longest_job": {
+   "name": "test-other-os (windows-latest, 3.11)",
+   "running": 69.0,
+   "on_path": true,
+   "saves_if_instant": 13.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "llm-router",
+  "run_id": 46249623553,
+  "number": 5,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-29T09:53:44Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/llm-router/actions/runs/46249623553",
+  "jobs": 10,
+  "has_needs": false,
+  "max_parallel": 7,
+  "dependencies": "workflow",
+  "wall": 179.0,
+  "path": [
+   "test-other-os (windows-latest, 3.11)"
+  ],
+  "path_running": 69.0,
+  "path_waiting": 110.0,
+  "share": 0.3855,
+  "tie_at_end": false,
+  "best": {
+   "label": "test-other-os (windows-latest, 3.11)",
+   "saves": 14.0,
+   "then": "test (3.12)",
+   "run": 69.0
+  },
+  "longest_job": {
+   "name": "test-other-os (windows-latest, 3.11)",
+   "running": 69.0,
+   "on_path": true,
+   "saves_if_instant": 14.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 37923634677,
+  "number": 1,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-09T11:25:31Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/37923634677",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 137.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 130.0,
+  "path_waiting": 7.0,
+  "share": 0.9489,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 115.0,
+   "then": null,
+   "run": 115.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 115.0,
+   "on_path": true,
+   "saves_if_instant": 115.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 38893305223,
+  "number": 2,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-16T11:22:08Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/38893305223",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 105.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 99.0,
+  "path_waiting": 6.0,
+  "share": 0.9429,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 87.0,
+   "then": null,
+   "run": 87.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 87.0,
+   "on_path": true,
+   "saves_if_instant": 87.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 39760395836,
+  "number": 3,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-22T10:05:02Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/39760395836",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 113.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 106.0,
+  "path_waiting": 7.0,
+  "share": 0.9381,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 90.0,
+   "then": null,
+   "run": 90.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 90.0,
+   "on_path": true,
+   "saves_if_instant": 90.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 39929330556,
+  "number": 4,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-23T09:05:29Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/39929330556",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 108.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 102.0,
+  "path_waiting": 6.0,
+  "share": 0.9444,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 86.0,
+   "then": null,
+   "run": 86.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 86.0,
+   "on_path": true,
+   "saves_if_instant": 86.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 41046562774,
+  "number": 5,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-30T11:13:46Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/41046562774",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 142.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 134.0,
+  "path_waiting": 8.0,
+  "share": 0.9437,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 85.0,
+   "then": null,
+   "run": 85.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 85.0,
+   "on_path": true,
+   "saves_if_instant": 85.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 41058070792,
+  "number": 6,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-30T12:47:54Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/41058070792",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 114.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 105.0,
+  "path_waiting": 9.0,
+  "share": 0.9211,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 89.0,
+   "then": null,
+   "run": 89.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 89.0,
+   "on_path": true,
+   "saves_if_instant": 89.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 41058898873,
+  "number": 7,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-30T12:54:21Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/41058898873",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 108.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 101.0,
+  "path_waiting": 7.0,
+  "share": 0.9352,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 85.0,
+   "then": null,
+   "run": 85.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 85.0,
+   "on_path": true,
+   "saves_if_instant": 85.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 41447982034,
+  "number": 8,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-02T12:50:37Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/41447982034",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 106.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 98.0,
+  "path_waiting": 8.0,
+  "share": 0.9245,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 81.0,
+   "then": null,
+   "run": 81.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 81.0,
+   "on_path": true,
+   "saves_if_instant": 81.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 41462908307,
+  "number": 9,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-02T14:32:23Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/41462908307",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 134.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 117.0,
+  "path_waiting": 17.0,
+  "share": 0.8731,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 102.0,
+   "then": null,
+   "run": 102.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 102.0,
+   "on_path": true,
+   "saves_if_instant": 102.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 41831372019,
+  "number": 10,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-04T12:40:56Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/41831372019",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 118.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 111.0,
+  "path_waiting": 7.0,
+  "share": 0.9407,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 75.0,
+   "then": null,
+   "run": 75.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 75.0,
+   "on_path": true,
+   "saves_if_instant": 75.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 42208656672,
+  "number": 11,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-06T11:13:39Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/42208656672",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 102.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 94.0,
+  "path_waiting": 8.0,
+  "share": 0.9216,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 81.0,
+   "then": null,
+   "run": 81.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 81.0,
+   "on_path": true,
+   "saves_if_instant": 81.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 42209425923,
+  "number": 12,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-06T11:19:46Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/42209425923",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 120.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 113.0,
+  "path_waiting": 7.0,
+  "share": 0.9417,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 91.0,
+   "then": null,
+   "run": 91.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 91.0,
+   "on_path": true,
+   "saves_if_instant": 91.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 42365225744,
+  "number": 13,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-07T10:44:33Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/42365225744",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 93.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 88.0,
+  "path_waiting": 5.0,
+  "share": 0.9462,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 73.0,
+   "then": null,
+   "run": 73.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 73.0,
+   "on_path": true,
+   "saves_if_instant": 73.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 42613893721,
+  "number": 14,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-09T12:03:50Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/42613893721",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 101.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 94.0,
+  "path_waiting": 7.0,
+  "share": 0.9307,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 80.0,
+   "then": null,
+   "run": 80.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 80.0,
+   "on_path": true,
+   "saves_if_instant": 80.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 42626664498,
+  "number": 15,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-09T13:34:30Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/42626664498",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 136.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 130.0,
+  "path_waiting": 6.0,
+  "share": 0.9559,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 84.0,
+   "then": null,
+   "run": 84.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 84.0,
+   "on_path": true,
+   "saves_if_instant": 84.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 42814934947,
+  "number": 16,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-10T12:20:37Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/42814934947",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 121.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 113.0,
+  "path_waiting": 8.0,
+  "share": 0.9339,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 90.0,
+   "then": null,
+   "run": 90.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 90.0,
+   "on_path": true,
+   "saves_if_instant": 90.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 42819871824,
+  "number": 17,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-10T12:55:23Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/42819871824",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 106.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 98.0,
+  "path_waiting": 8.0,
+  "share": 0.9245,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 84.0,
+   "then": null,
+   "run": 84.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 84.0,
+   "on_path": true,
+   "saves_if_instant": 84.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 42824298167,
+  "number": 18,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-10T13:24:57Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/42824298167",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 111.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 103.0,
+  "path_waiting": 8.0,
+  "share": 0.9279,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 90.0,
+   "then": null,
+   "run": 90.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 90.0,
+   "on_path": true,
+   "saves_if_instant": 90.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 42827267054,
+  "number": 19,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-10T13:44:24Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/42827267054",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 115.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 108.0,
+  "path_waiting": 7.0,
+  "share": 0.9391,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 91.0,
+   "then": null,
+   "run": 91.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 91.0,
+   "on_path": true,
+   "saves_if_instant": 91.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 42829211872,
+  "number": 20,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-10T13:56:50Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/42829211872",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 121.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 113.0,
+  "path_waiting": 8.0,
+  "share": 0.9339,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 97.0,
+   "then": null,
+   "run": 97.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 97.0,
+   "on_path": true,
+   "saves_if_instant": 97.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 43006549027,
+  "number": 21,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-11T10:47:28Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/43006549027",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 113.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 107.0,
+  "path_waiting": 6.0,
+  "share": 0.9469,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 91.0,
+   "then": null,
+   "run": 91.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 91.0,
+   "on_path": true,
+   "saves_if_instant": 91.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 43226091602,
+  "number": 22,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-12T13:18:50Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/43226091602",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 110.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 104.0,
+  "path_waiting": 6.0,
+  "share": 0.9455,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 89.0,
+   "then": null,
+   "run": 89.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 89.0,
+   "on_path": true,
+   "saves_if_instant": 89.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 43417399619,
+  "number": 23,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-13T11:28:56Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/43417399619",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 123.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 116.0,
+  "path_waiting": 7.0,
+  "share": 0.9431,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 101.0,
+   "then": null,
+   "run": 101.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 101.0,
+   "on_path": true,
+   "saves_if_instant": 101.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 43438580155,
+  "number": 24,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-13T13:59:58Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/43438580155",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 177.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 169.0,
+  "path_waiting": 8.0,
+  "share": 0.9548,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 144.0,
+   "then": null,
+   "run": 144.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 144.0,
+   "on_path": true,
+   "saves_if_instant": 144.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 43459633039,
+  "number": 25,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-13T16:08:13Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/43459633039",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 125.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 117.0,
+  "path_waiting": 8.0,
+  "share": 0.936,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 101.0,
+   "then": null,
+   "run": 101.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 101.0,
+   "on_path": true,
+   "saves_if_instant": 101.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 44089507997,
+  "number": 26,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-17T13:06:55Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/44089507997",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 129.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 121.0,
+  "path_waiting": 8.0,
+  "share": 0.938,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 107.0,
+   "then": null,
+   "run": 107.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 107.0,
+   "on_path": true,
+   "saves_if_instant": 107.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 44141344408,
+  "number": 27,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-17T17:50:20Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/44141344408",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 111.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 103.0,
+  "path_waiting": 8.0,
+  "share": 0.9279,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 89.0,
+   "then": null,
+   "run": 89.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 89.0,
+   "on_path": true,
+   "saves_if_instant": 89.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 44144200898,
+  "number": 28,
+  "attempt": 2,
+  "outcome": "success",
+  "created_at": "2026-11-17T18:06:13Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/44144200898",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 124.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 114.0,
+  "path_waiting": 10.0,
+  "share": 0.9194,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 102.0,
+   "then": null,
+   "run": 102.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 102.0,
+   "on_path": true,
+   "saves_if_instant": 102.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 44292007723,
+  "number": 29,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-18T11:08:58Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/44292007723",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 125.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 117.0,
+  "path_waiting": 8.0,
+  "share": 0.936,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 101.0,
+   "then": null,
+   "run": 101.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 101.0,
+   "on_path": true,
+   "saves_if_instant": 101.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 44491829629,
+  "number": 30,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-19T08:55:59Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/44491829629",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 111.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 103.0,
+  "path_waiting": 8.0,
+  "share": 0.9279,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 87.0,
+   "then": null,
+   "run": 87.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 87.0,
+   "on_path": true,
+   "saves_if_instant": 87.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 44711921013,
+  "number": 31,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-20T09:34:49Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/44711921013",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 121.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 113.0,
+  "path_waiting": 8.0,
+  "share": 0.9339,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 100.0,
+   "then": null,
+   "run": 100.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 100.0,
+   "on_path": true,
+   "saves_if_instant": 100.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 45145922504,
+  "number": 32,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-23T09:19:07Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/45145922504",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 119.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 112.0,
+  "path_waiting": 7.0,
+  "share": 0.9412,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 98.0,
+   "then": null,
+   "run": 98.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 98.0,
+   "on_path": true,
+   "saves_if_instant": 98.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 45582449645,
+  "number": 33,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-25T09:07:45Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/45582449645",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 123.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 116.0,
+  "path_waiting": 7.0,
+  "share": 0.9431,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 101.0,
+   "then": null,
+   "run": 101.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 101.0,
+   "on_path": true,
+   "saves_if_instant": 101.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 45961190106,
+  "number": 34,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-27T07:50:03Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/45961190106",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 123.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 116.0,
+  "path_waiting": 7.0,
+  "share": 0.9431,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 100.0,
+   "then": null,
+   "run": 100.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 100.0,
+   "on_path": true,
+   "saves_if_instant": 100.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "mohsinaliwork686-rgb.github.io",
+  "run_id": 46135280174,
+  "number": 35,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-28T10:27:38Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/46135280174",
+  "jobs": 2,
+  "has_needs": true,
+  "max_parallel": 1,
+  "dependencies": "workflow",
+  "wall": 123.0,
+  "path": [
+   "test",
+   "deploy"
+  ],
+  "path_running": 117.0,
+  "path_waiting": 6.0,
+  "share": 0.9512,
+  "tie_at_end": false,
+  "best": {
+   "label": "test",
+   "saves": 102.0,
+   "then": null,
+   "run": 102.0
+  },
+  "longest_job": {
+   "name": "test",
+   "running": 102.0,
+   "on_path": true,
+   "saves_if_instant": 102.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "promptlint",
+  "run_id": 36165723353,
+  "number": 1,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-09-25T17:13:07Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/promptlint/actions/runs/36165723353",
+  "jobs": 11,
+  "has_needs": false,
+  "max_parallel": 8,
+  "dependencies": "workflow",
+  "wall": 100.0,
+  "path": [
+   "test (ubuntu-latest, 3.12)"
+  ],
+  "path_running": 15.0,
+  "path_waiting": 85.0,
+  "share": 0.15,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (ubuntu-latest, 3.12)",
+   "saves": 15.0,
+   "then": null,
+   "run": 15.0
+  },
+  "longest_job": {
+   "name": "test (windows-latest, 3.12)",
+   "running": 61.0,
+   "on_path": false,
+   "saves_if_instant": 0.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "promptlint",
+  "run_id": 36166127722,
+  "number": 2,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-09-25T17:16:55Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/promptlint/actions/runs/36166127722",
+  "jobs": 11,
+  "has_needs": false,
+  "max_parallel": 10,
+  "dependencies": "workflow",
+  "wall": 44.0,
+  "path": [
+   "test (windows-latest, 3.13)"
+  ],
+  "path_running": 41.0,
+  "path_waiting": 3.0,
+  "share": 0.9318,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (all 9 jobs)",
+   "saves": 30.0,
+   "then": "dogfood",
+   "run": 179.0
+  },
+  "longest_job": {
+   "name": "test (windows-latest, 3.13)",
+   "running": 41.0,
+   "on_path": true,
+   "saves_if_instant": 8.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "promptlint",
+  "run_id": 42817094568,
+  "number": 3,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-10T12:35:44Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/promptlint/actions/runs/42817094568",
+  "jobs": 11,
+  "has_needs": false,
+  "max_parallel": 11,
+  "dependencies": "workflow",
+  "wall": 40.0,
+  "path": [
+   "test (windows-latest, 3.12)"
+  ],
+  "path_running": 36.0,
+  "path_waiting": 4.0,
+  "share": 0.9,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (all 9 jobs)",
+   "saves": 28.0,
+   "then": "dogfood",
+   "run": 171.0
+  },
+  "longest_job": {
+   "name": "test (windows-latest, 3.12)",
+   "running": 36.0,
+   "on_path": true,
+   "saves_if_instant": 3.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "promptlint",
+  "run_id": 46249638718,
+  "number": 4,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-29T09:53:56Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/promptlint/actions/runs/46249638718",
+  "jobs": 11,
+  "has_needs": false,
+  "max_parallel": 3,
+  "dependencies": "workflow",
+  "wall": 136.0,
+  "path": [
+   "test (ubuntu-latest, 3.11)"
+  ],
+  "path_running": 11.0,
+  "path_waiting": 125.0,
+  "share": 0.0809,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (all 9 jobs)",
+   "saves": 11.0,
+   "then": null,
+   "run": 171.0
+  },
+  "longest_job": {
+   "name": "test (windows-latest, 3.11)",
+   "running": 36.0,
+   "on_path": false,
+   "saves_if_instant": 0.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "ragsweep",
+  "run_id": 36997770737,
+  "number": 1,
+  "attempt": 1,
+  "outcome": "failure",
+  "created_at": "2026-10-02T10:51:18Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/ragsweep/actions/runs/36997770737",
+  "jobs": 11,
+  "has_needs": false,
+  "max_parallel": 11,
+  "dependencies": "workflow",
+  "wall": 62.0,
+  "path": [
+   "test (windows-latest, 3.11)"
+  ],
+  "path_running": 58.0,
+  "path_waiting": 4.0,
+  "share": 0.9355,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (all 9 jobs)",
+   "saves": 43.0,
+   "then": "dogfood",
+   "run": 343.0
+  },
+  "longest_job": {
+   "name": "test (windows-latest, 3.11)",
+   "running": 58.0,
+   "on_path": true,
+   "saves_if_instant": 5.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "ragsweep",
+  "run_id": 36997812991,
+  "number": 2,
+  "attempt": 1,
+  "outcome": "failure",
+  "created_at": "2026-10-02T10:51:45Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/ragsweep/actions/runs/36997812991",
+  "jobs": 11,
+  "has_needs": false,
+  "max_parallel": 10,
+  "dependencies": "workflow",
+  "wall": 98.0,
+  "path": [
+   "test (windows-latest, 3.13)"
+  ],
+  "path_running": 91.0,
+  "path_waiting": 7.0,
+  "share": 0.9286,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (all 9 jobs)",
+   "saves": 79.0,
+   "then": "dogfood",
+   "run": 457.0
+  },
+  "longest_job": {
+   "name": "test (windows-latest, 3.11)",
+   "running": 93.0,
+   "on_path": false,
+   "saves_if_instant": 0.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "ragsweep",
+  "run_id": 36997951817,
+  "number": 3,
+  "attempt": 1,
+  "outcome": "failure",
+  "created_at": "2026-10-02T10:53:13Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/ragsweep/actions/runs/36997951817",
+  "jobs": 11,
+  "has_needs": false,
+  "max_parallel": 10,
+  "dependencies": "workflow",
+  "wall": 69.0,
+  "path": [
+   "test (macos-latest, 3.13)"
+  ],
+  "path_running": 60.0,
+  "path_waiting": 9.0,
+  "share": 0.8696,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (all 9 jobs)",
+   "saves": 54.0,
+   "then": "dogfood",
+   "run": 371.0
+  },
+  "longest_job": {
+   "name": "test (windows-latest, 3.12)",
+   "running": 62.0,
+   "on_path": false,
+   "saves_if_instant": 0.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "ragsweep",
+  "run_id": 36998217522,
+  "number": 4,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-02T10:56:03Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/ragsweep/actions/runs/36998217522",
+  "jobs": 11,
+  "has_needs": false,
+  "max_parallel": 11,
+  "dependencies": "workflow",
+  "wall": 114.0,
+  "path": [
+   "lint"
+  ],
+  "path_running": 111.0,
+  "path_waiting": 3.0,
+  "share": 0.9737,
+  "tie_at_end": false,
+  "best": {
+   "label": "lint",
+   "saves": 29.0,
+   "then": "test (windows-latest, 3.12)",
+   "run": 111.0
+  },
+  "longest_job": {
+   "name": "lint",
+   "running": 111.0,
+   "on_path": true,
+   "saves_if_instant": 29.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "ragsweep",
+  "run_id": 41046210155,
+  "number": 5,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-10-30T11:10:55Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/ragsweep/actions/runs/41046210155",
+  "jobs": 11,
+  "has_needs": false,
+  "max_parallel": 11,
+  "dependencies": "workflow",
+  "wall": 84.0,
+  "path": [
+   "test (windows-latest, 3.12)"
+  ],
+  "path_running": 81.0,
+  "path_waiting": 3.0,
+  "share": 0.9643,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (all 9 jobs)",
+   "saves": 68.0,
+   "then": "dogfood",
+   "run": 373.0
+  },
+  "longest_job": {
+   "name": "test (windows-latest, 3.12)",
+   "running": 81.0,
+   "on_path": true,
+   "saves_if_instant": 23.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "ragsweep",
+  "run_id": 42817370486,
+  "number": 6,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-10T12:37:41Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/ragsweep/actions/runs/42817370486",
+  "jobs": 11,
+  "has_needs": false,
+  "max_parallel": 11,
+  "dependencies": "workflow",
+  "wall": 64.0,
+  "path": [
+   "test (macos-latest, 3.12)"
+  ],
+  "path_running": 60.0,
+  "path_waiting": 4.0,
+  "share": 0.9375,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (all 9 jobs)",
+   "saves": 48.0,
+   "then": "dogfood",
+   "run": 394.0
+  },
+  "longest_job": {
+   "name": "test (windows-latest, 3.11)",
+   "running": 60.0,
+   "on_path": false,
+   "saves_if_instant": 0.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "ragsweep",
+  "run_id": 46249634049,
+  "number": 7,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-29T09:53:52Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/ragsweep/actions/runs/46249634049",
+  "jobs": 11,
+  "has_needs": false,
+  "max_parallel": 5,
+  "dependencies": "workflow",
+  "wall": 161.0,
+  "path": [
+   "test (windows-latest, 3.12)"
+  ],
+  "path_running": 63.0,
+  "path_waiting": 98.0,
+  "share": 0.3913,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (all 9 jobs)",
+   "saves": 47.0,
+   "then": null,
+   "run": 350.0
+  },
+  "longest_job": {
+   "name": "test (windows-latest, 3.12)",
+   "running": 63.0,
+   "on_path": true,
+   "saves_if_instant": 8.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "redflag",
+  "run_id": 45994808883,
+  "number": 1,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-27T11:58:40Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/redflag/actions/runs/45994808883",
+  "jobs": 4,
+  "has_needs": false,
+  "max_parallel": 4,
+  "dependencies": "workflow",
+  "wall": 24.0,
+  "path": [
+   "test (3.12)"
+  ],
+  "path_running": 21.0,
+  "path_waiting": 3.0,
+  "share": 0.875,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (all 3 jobs)",
+   "saves": 8.0,
+   "then": "lint",
+   "run": 54.0
+  },
+  "longest_job": {
+   "name": "test (3.12)",
+   "running": 21.0,
+   "on_path": true,
+   "saves_if_instant": 3.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "redflag",
+  "run_id": 46141340945,
+  "number": 2,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-28T11:45:06Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/redflag/actions/runs/46141340945",
+  "jobs": 4,
+  "has_needs": false,
+  "max_parallel": 4,
+  "dependencies": "workflow",
+  "wall": 29.0,
+  "path": [
+   "lint"
+  ],
+  "path_running": 27.0,
+  "path_waiting": 2.0,
+  "share": 0.931,
+  "tie_at_end": false,
+  "best": {
+   "label": "lint",
+   "saves": 1.0,
+   "then": "test (3.13)",
+   "run": 27.0
+  },
+  "longest_job": {
+   "name": "lint",
+   "running": 27.0,
+   "on_path": true,
+   "saves_if_instant": 1.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "redflag",
+  "run_id": 46248931107,
+  "number": 3,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-29T09:45:07Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/redflag/actions/runs/46248931107",
+  "jobs": 4,
+  "has_needs": false,
+  "max_parallel": 4,
+  "dependencies": "workflow",
+  "wall": 32.0,
+  "path": [
+   "test (3.14)"
+  ],
+  "path_running": 29.0,
+  "path_waiting": 3.0,
+  "share": 0.9062,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (3.14)",
+   "saves": 1.0,
+   "then": "lint",
+   "run": 29.0
+  },
+  "longest_job": {
+   "name": "test (3.14)",
+   "running": 29.0,
+   "on_path": true,
+   "saves_if_instant": 1.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "redflag",
+  "run_id": 46249622731,
+  "number": 4,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-29T09:53:43Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/redflag/actions/runs/46249622731",
+  "jobs": 4,
+  "has_needs": false,
+  "max_parallel": 4,
+  "dependencies": "workflow",
+  "wall": 55.0,
+  "path": [
+   "test (3.13)"
+  ],
+  "path_running": 44.0,
+  "path_waiting": 11.0,
+  "share": 0.8,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (3.13)",
+   "saves": 5.0,
+   "then": "lint",
+   "run": 44.0
+  },
+  "longest_job": {
+   "name": "test (3.13)",
+   "running": 44.0,
+   "on_path": true,
+   "saves_if_instant": 5.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "redflag",
+  "run_id": 46249637918,
+  "number": 5,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-29T09:53:56Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/redflag/actions/runs/46249637918",
+  "jobs": 4,
+  "has_needs": false,
+  "max_parallel": 2,
+  "dependencies": "workflow",
+  "wall": 114.0,
+  "path": [
+   "test (3.14)"
+  ],
+  "path_running": 32.0,
+  "path_waiting": 82.0,
+  "share": 0.2807,
+  "tie_at_end": false,
+  "best": {
+   "label": "test (3.14)",
+   "saves": 11.0,
+   "then": "lint",
+   "run": 32.0
+  },
+  "longest_job": {
+   "name": "test (3.14)",
+   "running": 32.0,
+   "on_path": true,
+   "saves_if_instant": 11.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "rotadesk",
+  "run_id": 42612614002,
+  "number": 1,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-09T11:53:53Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/rotadesk/actions/runs/42612614002",
+  "jobs": 3,
+  "has_needs": false,
+  "max_parallel": 3,
+  "dependencies": "workflow",
+  "wall": 47.0,
+  "path": [
+   "build and test (windows-latest)"
+  ],
+  "path_running": 45.0,
+  "path_waiting": 2.0,
+  "share": 0.9574,
+  "tie_at_end": false,
+  "best": {
+   "label": "build (all 3 jobs)",
+   "saves": 43.0,
+   "then": null,
+   "run": 104.0
+  },
+  "longest_job": {
+   "name": "build and test (windows-latest)",
+   "running": 45.0,
+   "on_path": true,
+   "saves_if_instant": 9.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "rotadesk",
+  "run_id": 42806465429,
+  "number": 2,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-10T11:19:02Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/rotadesk/actions/runs/42806465429",
+  "jobs": 3,
+  "has_needs": false,
+  "max_parallel": 3,
+  "dependencies": "workflow",
+  "wall": 62.0,
+  "path": [
+   "build and test (windows-latest)"
+  ],
+  "path_running": 59.0,
+  "path_waiting": 3.0,
+  "share": 0.9516,
+  "tie_at_end": false,
+  "best": {
+   "label": "build (all 3 jobs)",
+   "saves": 58.0,
+   "then": null,
+   "run": 126.0
+  },
+  "longest_job": {
+   "name": "build and test (windows-latest)",
+   "running": 59.0,
+   "on_path": true,
+   "saves_if_instant": 10.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "rotadesk",
+  "run_id": 43010067583,
+  "number": 3,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-11T11:12:53Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/rotadesk/actions/runs/43010067583",
+  "jobs": 3,
+  "has_needs": false,
+  "max_parallel": 3,
+  "dependencies": "workflow",
+  "wall": 87.0,
+  "path": [
+   "build and test (windows-latest)"
+  ],
+  "path_running": 84.0,
+  "path_waiting": 3.0,
+  "share": 0.9655,
+  "tie_at_end": false,
+  "best": {
+   "label": "build (all 3 jobs)",
+   "saves": 84.0,
+   "then": null,
+   "run": 201.0
+  },
+  "longest_job": {
+   "name": "build and test (windows-latest)",
+   "running": 84.0,
+   "on_path": true,
+   "saves_if_instant": 19.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "rotadesk",
+  "run_id": 43219616614,
+  "number": 4,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-12T12:37:33Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/rotadesk/actions/runs/43219616614",
+  "jobs": 3,
+  "has_needs": false,
+  "max_parallel": 3,
+  "dependencies": "workflow",
+  "wall": 105.0,
+  "path": [
+   "build and test (windows-latest)"
+  ],
+  "path_running": 100.0,
+  "path_waiting": 5.0,
+  "share": 0.9524,
+  "tie_at_end": false,
+  "best": {
+   "label": "build (all 3 jobs)",
+   "saves": 100.0,
+   "then": null,
+   "run": 219.0
+  },
+  "longest_job": {
+   "name": "build and test (windows-latest)",
+   "running": 100.0,
+   "on_path": true,
+   "saves_if_instant": 25.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "rotadesk",
+  "run_id": 43416081771,
+  "number": 5,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-13T11:19:06Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/rotadesk/actions/runs/43416081771",
+  "jobs": 3,
+  "has_needs": false,
+  "max_parallel": 3,
+  "dependencies": "workflow",
+  "wall": 85.0,
+  "path": [
+   "build and test (ubuntu-latest)"
+  ],
+  "path_running": 83.0,
+  "path_waiting": 2.0,
+  "share": 0.9765,
+  "tie_at_end": false,
+  "best": {
+   "label": "build (all 3 jobs)",
+   "saves": 83.0,
+   "then": null,
+   "run": 188.0
+  },
+  "longest_job": {
+   "name": "build and test (ubuntu-latest)",
+   "running": 83.0,
+   "on_path": true,
+   "saves_if_instant": 1.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "rotadesk",
+  "run_id": 43871182529,
+  "number": 6,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-16T12:56:58Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/rotadesk/actions/runs/43871182529",
+  "jobs": 4,
+  "has_needs": false,
+  "max_parallel": 4,
+  "dependencies": "workflow",
+  "wall": 80.0,
+  "path": [
+   "build and test (ubuntu-latest)"
+  ],
+  "path_running": 78.0,
+  "path_waiting": 2.0,
+  "share": 0.975,
+  "tie_at_end": false,
+  "best": {
+   "label": "build (all 3 jobs)",
+   "saves": 64.0,
+   "then": "web app",
+   "run": 165.0
+  },
+  "longest_job": {
+   "name": "build and test (ubuntu-latest)",
+   "running": 78.0,
+   "on_path": true,
+   "saves_if_instant": 7.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "rotadesk",
+  "run_id": 44060442051,
+  "number": 7,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-17T09:58:16Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/rotadesk/actions/runs/44060442051",
+  "jobs": 5,
+  "has_needs": false,
+  "max_parallel": 5,
+  "dependencies": "workflow",
+  "wall": 91.0,
+  "path": [
+   "build and test (windows-latest)"
+  ],
+  "path_running": 88.0,
+  "path_waiting": 3.0,
+  "share": 0.967,
+  "tie_at_end": false,
+  "best": {
+   "label": "build (all 3 jobs)",
+   "saves": 58.0,
+   "then": "docker image",
+   "run": 222.0
+  },
+  "longest_job": {
+   "name": "build and test (windows-latest)",
+   "running": 88.0,
+   "on_path": true,
+   "saves_if_instant": 1.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "rotadesk",
+  "run_id": 44282510620,
+  "number": 8,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-18T10:08:19Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/rotadesk/actions/runs/44282510620",
+  "jobs": 8,
+  "has_needs": false,
+  "max_parallel": 8,
+  "dependencies": "workflow",
+  "wall": 108.0,
+  "path": [
+   "web app"
+  ],
+  "path_running": 85.0,
+  "path_waiting": 23.0,
+  "share": 0.787,
+  "tie_at_end": false,
+  "best": {
+   "label": "web (all 2 jobs)",
+   "saves": 7.0,
+   "then": "build and test (windows-latest)",
+   "run": 171.0
+  },
+  "longest_job": {
+   "name": "build and test (windows-latest)",
+   "running": 89.0,
+   "on_path": false,
+   "saves_if_instant": 0.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "rotadesk",
+  "run_id": 44290434517,
+  "number": 9,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-18T10:58:57Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/rotadesk/actions/runs/44290434517",
+  "jobs": 5,
+  "has_needs": false,
+  "max_parallel": 5,
+  "dependencies": "workflow",
+  "wall": 82.0,
+  "path": [
+   "web app"
+  ],
+  "path_running": 80.0,
+  "path_waiting": 2.0,
+  "share": 0.9756,
+  "tie_at_end": false,
+  "best": {
+   "label": "web app",
+   "saves": 1.0,
+   "then": "build and test (windows-latest)",
+   "run": 80.0
+  },
+  "longest_job": {
+   "name": "web app",
+   "running": 80.0,
+   "on_path": true,
+   "saves_if_instant": 1.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "rotadesk",
+  "run_id": 44290503388,
+  "number": 10,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-18T10:59:25Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/rotadesk/actions/runs/44290503388",
+  "jobs": 5,
+  "has_needs": false,
+  "max_parallel": 4,
+  "dependencies": "workflow",
+  "wall": 365.0,
+  "path": [
+   "build and test (macos-latest)"
+  ],
+  "path_running": 61.0,
+  "path_waiting": 304.0,
+  "share": 0.1671,
+  "tie_at_end": false,
+  "best": {
+   "label": "build and test (macos-latest)",
+   "saves": 61.0,
+   "then": null,
+   "run": 61.0
+  },
+  "longest_job": {
+   "name": "build and test (windows-latest)",
+   "running": 94.0,
+   "on_path": false,
+   "saves_if_instant": 0.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "rotadesk",
+  "run_id": 46249602216,
+  "number": 11,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-29T09:53:28Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/rotadesk/actions/runs/46249602216",
+  "jobs": 5,
+  "has_needs": false,
+  "max_parallel": 5,
+  "dependencies": "workflow",
+  "wall": 96.0,
+  "path": [
+   "build and test (ubuntu-latest)"
+  ],
+  "path_running": 94.0,
+  "path_waiting": 2.0,
+  "share": 0.9792,
+  "tie_at_end": false,
+  "best": {
+   "label": "build (all 3 jobs)",
+   "saves": 63.0,
+   "then": "docker image",
+   "run": 185.0
+  },
+  "longest_job": {
+   "name": "build and test (ubuntu-latest)",
+   "running": 94.0,
+   "on_path": true,
+   "saves_if_instant": 27.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "semcache",
+  "run_id": 41459551355,
+  "number": 1,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-02T14:11:20Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/semcache/actions/runs/41459551355",
+  "jobs": 9,
+  "has_needs": false,
+  "max_parallel": 9,
+  "dependencies": "workflow",
+  "wall": 46.0,
+  "path": [
+   "test-other-os (windows-latest, 3.11)"
+  ],
+  "path_running": 41.0,
+  "path_waiting": 5.0,
+  "share": 0.8913,
+  "tie_at_end": false,
+  "best": {
+   "label": "test-other-os (windows-latest, 3.11)",
+   "saves": 3.0,
+   "then": "test (3.11)",
+   "run": 41.0
+  },
+  "longest_job": {
+   "name": "test-other-os (windows-latest, 3.11)",
+   "running": 41.0,
+   "on_path": true,
+   "saves_if_instant": 3.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "semcache",
+  "run_id": 41459856857,
+  "number": 2,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-02T14:13:17Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/semcache/actions/runs/41459856857",
+  "jobs": 9,
+  "has_needs": false,
+  "max_parallel": 9,
+  "dependencies": "workflow",
+  "wall": 67.0,
+  "path": [
+   "test-other-os (windows-latest, 3.11)"
+  ],
+  "path_running": 50.0,
+  "path_waiting": 17.0,
+  "share": 0.7463,
+  "tie_at_end": false,
+  "best": {
+   "label": "test-other-os (windows-latest, 3.11)",
+   "saves": 19.0,
+   "then": "test (3.14)",
+   "run": 50.0
+  },
+  "longest_job": {
+   "name": "test-other-os (windows-latest, 3.11)",
+   "running": 50.0,
+   "on_path": true,
+   "saves_if_instant": 19.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "semcache",
+  "run_id": 41632033140,
+  "number": 3,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-03T12:00:05Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/semcache/actions/runs/41632033140",
+  "jobs": 9,
+  "has_needs": false,
+  "max_parallel": 9,
+  "dependencies": "workflow",
+  "wall": 48.0,
+  "path": [
+   "test-other-os (windows-latest, 3.14)"
+  ],
+  "path_running": 45.0,
+  "path_waiting": 3.0,
+  "share": 0.9375,
+  "tie_at_end": false,
+  "best": {
+   "label": "test-other-os (all 4 jobs)",
+   "saves": 15.0,
+   "then": "test (3.14)",
+   "run": 121.0
+  },
+  "longest_job": {
+   "name": "test-other-os (windows-latest, 3.14)",
+   "running": 45.0,
+   "on_path": true,
+   "saves_if_instant": 12.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "semcache",
+  "run_id": 41813959175,
+  "number": 4,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-04T10:24:17Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/semcache/actions/runs/41813959175",
+  "jobs": 10,
+  "has_needs": false,
+  "max_parallel": 10,
+  "dependencies": "workflow",
+  "wall": 45.0,
+  "path": [
+   "test-other-os (windows-latest, 3.11)"
+  ],
+  "path_running": 42.0,
+  "path_waiting": 3.0,
+  "share": 0.9333,
+  "tie_at_end": false,
+  "best": {
+   "label": "test-other-os (all 4 jobs)",
+   "saves": 8.0,
+   "then": "test (3.11)",
+   "run": 124.0
+  },
+  "longest_job": {
+   "name": "test-other-os (windows-latest, 3.11)",
+   "running": 42.0,
+   "on_path": true,
+   "saves_if_instant": 2.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "semcache",
+  "run_id": 42014049426,
+  "number": 5,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-05T10:50:36Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/semcache/actions/runs/42014049426",
+  "jobs": 10,
+  "has_needs": false,
+  "max_parallel": 10,
+  "dependencies": "workflow",
+  "wall": 52.0,
+  "path": [
+   "test-other-os (windows-latest, 3.11)"
+  ],
+  "path_running": 49.0,
+  "path_waiting": 3.0,
+  "share": 0.9423,
+  "tie_at_end": false,
+  "best": {
+   "label": "test-other-os (windows-latest, 3.11)",
+   "saves": 7.0,
+   "then": "test-other-os (windows-latest, 3.14)",
+   "run": 49.0
+  },
+  "longest_job": {
+   "name": "test-other-os (windows-latest, 3.11)",
+   "running": 49.0,
+   "on_path": true,
+   "saves_if_instant": 7.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "semcache",
+  "run_id": 42207627940,
+  "number": 6,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-06T11:05:40Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/semcache/actions/runs/42207627940",
+  "jobs": 10,
+  "has_needs": false,
+  "max_parallel": 10,
+  "dependencies": "workflow",
+  "wall": 60.0,
+  "path": [
+   "test-other-os (windows-latest, 3.11)"
+  ],
+  "path_running": 57.0,
+  "path_waiting": 3.0,
+  "share": 0.95,
+  "tie_at_end": false,
+  "best": {
+   "label": "test-other-os (all 4 jobs)",
+   "saves": 24.0,
+   "then": "test (3.14)",
+   "run": 128.0
+  },
+  "longest_job": {
+   "name": "test-other-os (windows-latest, 3.11)",
+   "running": 57.0,
+   "on_path": true,
+   "saves_if_instant": 22.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "semcache",
+  "run_id": 42208106697,
+  "number": 7,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-06T11:09:23Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/semcache/actions/runs/42208106697",
+  "jobs": 10,
+  "has_needs": false,
+  "max_parallel": 10,
+  "dependencies": "workflow",
+  "wall": 49.0,
+  "path": [
+   "test-other-os (windows-latest, 3.11)"
+  ],
+  "path_running": 46.0,
+  "path_waiting": 3.0,
+  "share": 0.9388,
+  "tie_at_end": false,
+  "best": {
+   "label": "test-other-os (all 4 jobs)",
+   "saves": 12.0,
+   "then": "test (3.14)",
+   "run": 132.0
+  },
+  "longest_job": {
+   "name": "test-other-os (windows-latest, 3.11)",
+   "running": 46.0,
+   "on_path": true,
+   "saves_if_instant": 4.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "semcache",
+  "run_id": 42818407451,
+  "number": 8,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-10T12:45:04Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/semcache/actions/runs/42818407451",
+  "jobs": 10,
+  "has_needs": false,
+  "max_parallel": 10,
+  "dependencies": "workflow",
+  "wall": 53.0,
+  "path": [
+   "test-other-os (windows-latest, 3.11)"
+  ],
+  "path_running": 48.0,
+  "path_waiting": 5.0,
+  "share": 0.9057,
+  "tie_at_end": false,
+  "best": {
+   "label": "test-other-os (all 4 jobs)",
+   "saves": 18.0,
+   "then": "test (3.12)",
+   "run": 124.0
+  },
+  "longest_job": {
+   "name": "test-other-os (windows-latest, 3.11)",
+   "running": 48.0,
+   "on_path": true,
+   "saves_if_instant": 14.0
+  },
+  "warnings": []
+ },
+ {
+  "repo": "semcache",
+  "run_id": 46249606931,
+  "number": 9,
+  "attempt": 1,
+  "outcome": "success",
+  "created_at": "2026-11-29T09:53:31Z",
+  "url": "https://github.com/mohsinaliwork686-rgb/semcache/actions/runs/46249606931",
+  "jobs": 10,
+  "has_needs": false,
+  "max_parallel": 8,
+  "dependencies": "workflow",
+  "wall": 71.0,
+  "path": [
+   "test-other-os (windows-latest, 3.11)"
+  ],
+  "path_running": 45.0,
+  "path_waiting": 26.0,
+  "share": 0.6338,
+  "tie_at_end": false,
+  "best": {
+   "label": "test-other-os (windows-latest, 3.11)",
+   "saves": 18.0,
+   "then": "test-other-os (windows-latest, 3.14)",
+   "run": 45.0
+  },
+  "longest_job": {
+   "name": "test-other-os (windows-latest, 3.11)",
+   "running": 45.0,
+   "on_path": true,
+   "saves_if_instant": 18.0
+  },
+  "warnings": []
+ }
+]

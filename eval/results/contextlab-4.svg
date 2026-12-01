@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="352" viewBox="0 0 960 352" role="img" aria-labelledby="t d">
+<title id="t">mohsinaliwork686-rgb/contextlab · ci #4</title>
+<desc id="d">3m 16s across 8 jobs · critical path 1m 32s running (47%) + 1m 44s waiting. Critical path: check (macos-latest, 20) (57s), then deploy (35s). Speeding up check (all 6 jobs) would save up to 57s.</desc>
+<style>text{font-family:system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;font-size:12px}.num{font-variant-numeric:tabular-nums}.title{font-size:16px;font-weight:600}.sub{font-size:13px}.small{font-size:11px}.strong{font-weight:600}.hit{fill:transparent}.grid,.axis,.link{stroke-width:1;fill:none}.wait-crit,.wait-other{stroke-width:2;stroke-linecap:round;fill:none}.halo{stroke-width:4px;stroke-linejoin:round;paint-order:stroke}.bg{fill:#ffffff}.t1{fill:#191919}.t2{fill:#666666}.grid{stroke:#e7e7e7}.axis{stroke:#c2c2c2}.crit{fill:#257de0}.other{fill:#c2c2c2}.wait-crit{stroke:#257de0}.wait-other{stroke:#666666}.halo{stroke:#ffffff}.gap{fill:#ffffff}.link{stroke:#666666}.inside{fill:#ffffff}.bad{fill:#dc3c3d}@media (prefers-color-scheme: dark){.bg{fill:#191919}.t1{fill:#efefef}.t2{fill:#9c9c9c}.grid{stroke:#303030}.axis{stroke:#474747}.crit{fill:#338ced}.other{fill:#474747}.wait-crit{stroke:#338ced}.wait-other{stroke:#9c9c9c}.halo{stroke:#191919}.gap{fill:#191919}.link{stroke:#9c9c9c}.inside{fill:#ffffff}.bad{fill:#dc3c3d}}</style>
+<rect class="bg" x="0" y="0" width="960" height="352"/>
+<text class="t1 title" x="24" y="34">mohsinaliwork686-rgb/contextlab · ci #4</text>
+<text class="t2 sub" x="24" y="56">3m 16s across 8 jobs · critical path 1m 32s running (47%) + 1m 44s waiting</text>
+<rect class="crit" x="24" y="70" width="12" height="12" rx="3"/>
+<text class="t2" x="42" y="80">Critical path</text>
+<rect class="other" x="157.6" y="70" width="12" height="12" rx="3"/>
+<text class="t2" x="175.6" y="80">Other jobs</text>
+<path class="wait-other" d="M270.6 76H280.6"/>
+<text class="t2" x="287.6" y="80">Waiting to start</text>
+<line class="grid" x1="235.2" y1="98" x2="235.2" y2="312"/>
+<text class="t2 small num" x="235.2" y="330" text-anchor="middle">0</text>
+<line class="grid" x1="321" y1="98" x2="321" y2="312"/>
+<text class="t2 small num" x="321" y="330" text-anchor="middle">30s</text>
+<line class="grid" x1="406.9" y1="98" x2="406.9" y2="312"/>
+<text class="t2 small num" x="406.9" y="330" text-anchor="middle">1m</text>
+<line class="grid" x1="492.7" y1="98" x2="492.7" y2="312"/>
+<text class="t2 small num" x="492.7" y="330" text-anchor="middle">1m 30s</text>
+<line class="grid" x1="578.5" y1="98" x2="578.5" y2="312"/>
+<text class="t2 small num" x="578.5" y="330" text-anchor="middle">2m</text>
+<line class="grid" x1="664.4" y1="98" x2="664.4" y2="312"/>
+<text class="t2 small num" x="664.4" y="330" text-anchor="middle">2m 30s</text>
+<line class="grid" x1="750.2" y1="98" x2="750.2" y2="312"/>
+<text class="t2 small num" x="750.2" y="330" text-anchor="middle">3m</text>
+<line class="axis" x1="235.2" y1="312" x2="796" y2="312"/>
+<path class="link" d="M684.4 150V292"/>
+<g><title>e2e · success · waited 33s, ran 55s · 1m 09s of slack</title>
+<text class="t2" x="24" y="121">e2e</text>
+<path class="wait-other" d="M236.2 117H328.6"/>
+<rect class="other" x="329.6" y="110" width="157.4" height="14" rx="3"/>
+<rect class="gap" x="337.2" y="110" width="2" height="14"/>
+<rect class="gap" x="345.8" y="110" width="2" height="14"/>
+<rect class="gap" x="380.1" y="110" width="2" height="14"/>
+<rect class="gap" x="405.9" y="110" width="2" height="14"/>
+<rect class="gap" x="451.7" y="110" width="2" height="14"/>
+<rect class="gap" x="477.4" y="110" width="2" height="14"/>
+<rect class="hit" x="332.5" y="106" width="2.9" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="335.3" y="106" width="2.9" height="22"><title>Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="338.2" y="106" width="8.6" height="22"><title>Run actions/setup-node@v7 · 3s</title></rect>
+<rect class="hit" x="346.8" y="106" width="34.3" height="22"><title>Run npm ci · 12s</title></rect>
+<rect class="hit" x="381.1" y="106" width="25.8" height="22"><title>Run npm run build · 9s</title></rect>
+<rect class="hit" x="406.9" y="106" width="45.8" height="22"><title>Make sure Chrome is present · 16s</title></rect>
+<rect class="hit" x="452.7" y="106" width="25.8" height="22"><title>Run npm run e2e · 9s</title></rect>
+<rect class="hit" x="478.4" y="106" width="2.9" height="22"><title>Post Run actions/checkout@v7 · 1s</title></rect>
+<rect class="bg" x="490" y="110" width="27.8" height="15"/>
+<text class="small halo" x="493" y="121"><tspan class="t2 num">55s</tspan></text>
+</g>
+<g><title>check (macos-latest, 20) · success · waited 1m 40s, ran 57s · on the critical path</title>
+<text class="t1 strong" x="24" y="147">check (macos-latest, 20)</text>
+<path class="wait-crit" d="M236.2 143H520.3"/>
+<rect class="crit" x="521.3" y="136" width="163.1" height="14" rx="3"/>
+<rect class="gap" x="531.8" y="136" width="2" height="14"/>
+<rect class="gap" x="551.8" y="136" width="2" height="14"/>
+<rect class="gap" x="597.6" y="136" width="2" height="14"/>
+<rect class="gap" x="611.9" y="136" width="2" height="14"/>
+<rect class="gap" x="626.2" y="136" width="2" height="14"/>
+<rect class="gap" x="634.8" y="136" width="2" height="14"/>
+<rect class="gap" x="666.2" y="136" width="2" height="14"/>
+<rect class="gap" x="674.8" y="136" width="2" height="14"/>
+<rect class="hit" x="524.2" y="132" width="2.9" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="527" y="132" width="5.7" height="22"><title>Run actions/checkout@v7 · 2s</title></rect>
+<rect class="hit" x="532.8" y="132" width="20" height="22"><title>Run actions/setup-node@v7 · 7s</title></rect>
+<rect class="hit" x="552.8" y="132" width="45.8" height="22"><title>Run npm ci · 16s</title></rect>
+<rect class="hit" x="598.6" y="132" width="14.3" height="22"><title>Typecheck · 5s</title></rect>
+<rect class="hit" x="612.9" y="132" width="14.3" height="22"><title>Lint · 5s</title></rect>
+<rect class="hit" x="627.2" y="132" width="8.6" height="22"><title>Test · 3s</title></rect>
+<rect class="hit" x="635.8" y="132" width="31.5" height="22"><title>Build · 11s</title></rect>
+<rect class="hit" x="667.2" y="132" width="5.7" height="22"><title>Post Run actions/setup-node@v7 · 2s</title></rect>
+<rect class="hit" x="673" y="132" width="2.9" height="22"><title>Post Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="675.8" y="132" width="2.9" height="22"><title>Complete job · 1s</title></rect>
+<rect class="bg" x="687.4" y="136" width="27.8" height="15"/>
+<text class="small halo" x="690.4" y="147"><tspan class="t1 num">57s</tspan></text>
+</g>
+<g><title>check (macos-latest, 22) · success · waited 1m 24s, ran 56s · 17s of slack</title>
+<text class="t2" x="24" y="173">check (macos-latest, 22)</text>
+<path class="wait-other" d="M236.2 169H474.5"/>
+<rect class="other" x="475.5" y="162" width="160.2" height="14" rx="3"/>
+<rect class="gap" x="486" y="162" width="2" height="14"/>
+<rect class="gap" x="551.8" y="162" width="2" height="14"/>
+<rect class="gap" x="560.4" y="162" width="2" height="14"/>
+<rect class="gap" x="571.8" y="162" width="2" height="14"/>
+<rect class="gap" x="580.4" y="162" width="2" height="14"/>
+<rect class="gap" x="611.9" y="162" width="2" height="14"/>
+<rect class="gap" x="623.3" y="162" width="2" height="14"/>
+<rect class="hit" x="481.3" y="158" width="5.7" height="22"><title>Run actions/checkout@v7 · 2s</title></rect>
+<rect class="hit" x="487" y="158" width="5.7" height="22"><title>Run actions/setup-node@v7 · 2s</title></rect>
+<rect class="hit" x="492.7" y="158" width="60.1" height="22"><title>Run npm ci · 21s</title></rect>
+<rect class="hit" x="552.8" y="158" width="8.6" height="22"><title>Typecheck · 3s</title></rect>
+<rect class="hit" x="561.4" y="158" width="11.4" height="22"><title>Lint · 4s</title></rect>
+<rect class="hit" x="572.8" y="158" width="8.6" height="22"><title>Test · 3s</title></rect>
+<rect class="hit" x="581.4" y="158" width="31.5" height="22"><title>Build · 11s</title></rect>
+<rect class="hit" x="612.9" y="158" width="11.4" height="22"><title>Post Run actions/setup-node@v7 · 4s</title></rect>
+<rect class="hit" x="624.3" y="158" width="2.9" height="22"><title>Post Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="627.2" y="158" width="5.7" height="22"><title>Complete job · 2s</title></rect>
+<rect class="bg" x="638.8" y="162" width="27.8" height="15"/>
+<text class="small halo" x="641.8" y="173"><tspan class="t2 num">56s</tspan></text>
+</g>
+<g><title>check (ubuntu-latest, 20) · success · waited 36s, ran 36s · 1m 25s of slack</title>
+<text class="t2" x="24" y="199">check (ubuntu-latest, 20)</text>
+<path class="wait-other" d="M236.2 195H337.2"/>
+<rect class="other" x="338.2" y="188" width="103" height="14" rx="3"/>
+<rect class="gap" x="345.8" y="188" width="2" height="14"/>
+<rect class="gap" x="357.2" y="188" width="2" height="14"/>
+<rect class="gap" x="385.8" y="188" width="2" height="14"/>
+<rect class="gap" x="400.2" y="188" width="2" height="14"/>
+<rect class="gap" x="425.9" y="188" width="2" height="14"/>
+<rect class="hit" x="341.1" y="184" width="2.9" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="343.9" y="184" width="2.9" height="22"><title>Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="346.8" y="184" width="11.4" height="22"><title>Run actions/setup-node@v7 · 4s</title></rect>
+<rect class="hit" x="358.2" y="184" width="28.6" height="22"><title>Run npm ci · 10s</title></rect>
+<rect class="hit" x="386.8" y="184" width="5.7" height="22"><title>Typecheck · 2s</title></rect>
+<rect class="hit" x="392.6" y="184" width="8.6" height="22"><title>Lint · 3s</title></rect>
+<rect class="hit" x="401.2" y="184" width="5.7" height="22"><title>Test · 2s</title></rect>
+<rect class="hit" x="406.9" y="184" width="20" height="22"><title>Build · 7s</title></rect>
+<rect class="hit" x="426.9" y="184" width="8.6" height="22"><title>Post Run actions/setup-node@v7 · 3s</title></rect>
+<rect class="bg" x="444.2" y="188" width="27.8" height="15"/>
+<text class="small halo" x="447.2" y="199"><tspan class="t2 num">36s</tspan></text>
+</g>
+<g><title>check (ubuntu-latest, 22) · success · waited 1m 14s, ran 26s · 57s of slack</title>
+<text class="t2" x="24" y="225">check (ubuntu-latest, 22)</text>
+<path class="wait-other" d="M236.2 221H445.9"/>
+<rect class="other" x="446.9" y="214" width="74.4" height="14" rx="3"/>
+<rect class="gap" x="463.1" y="214" width="2" height="14"/>
+<rect class="gap" x="480.3" y="214" width="2" height="14"/>
+<rect class="gap" x="494.6" y="214" width="2" height="14"/>
+<rect class="gap" x="511.7" y="214" width="2" height="14"/>
+<rect class="hit" x="449.8" y="210" width="2.9" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="452.7" y="210" width="11.4" height="22"><title>Run actions/setup-node@v7 · 4s</title></rect>
+<rect class="hit" x="464.1" y="210" width="17.2" height="22"><title>Run npm ci · 6s</title></rect>
+<rect class="hit" x="481.3" y="210" width="5.7" height="22"><title>Typecheck · 2s</title></rect>
+<rect class="hit" x="487" y="210" width="8.6" height="22"><title>Lint · 3s</title></rect>
+<rect class="hit" x="495.6" y="210" width="2.9" height="22"><title>Test · 1s</title></rect>
+<rect class="hit" x="498.4" y="210" width="14.3" height="22"><title>Build · 5s</title></rect>
+<rect class="hit" x="512.7" y="210" width="2.9" height="22"><title>Post Run actions/checkout@v7 · 1s</title></rect>
+<rect class="bg" x="524.3" y="214" width="27.8" height="15"/>
+<text class="small halo" x="527.3" y="225"><tspan class="t2 num">26s</tspan></text>
+</g>
+<g><title>check (windows-latest, 20) · success · waited 37s, ran 1m 07s · 53s of slack</title>
+<text class="t2" x="24" y="251">check (windows-latest, 20)</text>
+<path class="wait-other" d="M236.2 247H340.1"/>
+<rect class="other" x="341.1" y="240" width="191.7" height="14" rx="3"/>
+<rect class="gap" x="360.1" y="240" width="2" height="14"/>
+<rect class="gap" x="385.8" y="240" width="2" height="14"/>
+<rect class="gap" x="451.7" y="240" width="2" height="14"/>
+<rect class="gap" x="463.1" y="240" width="2" height="14"/>
+<rect class="gap" x="474.5" y="240" width="2" height="14"/>
+<rect class="gap" x="506" y="240" width="2" height="14"/>
+<rect class="gap" x="520.3" y="240" width="2" height="14"/>
+<rect class="hit" x="343.9" y="236" width="2.9" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="346.8" y="236" width="14.3" height="22"><title>Run actions/checkout@v7 · 5s</title></rect>
+<rect class="hit" x="361.1" y="236" width="25.8" height="22"><title>Run actions/setup-node@v7 · 9s</title></rect>
+<rect class="hit" x="386.8" y="236" width="65.8" height="22"><title>Run npm ci · 23s</title></rect>
+<rect class="hit" x="452.7" y="236" width="11.4" height="22"><title>Typecheck · 4s</title></rect>
+<rect class="hit" x="464.1" y="236" width="11.4" height="22"><title>Lint · 4s</title></rect>
+<rect class="hit" x="475.5" y="236" width="5.7" height="22"><title>Test · 2s</title></rect>
+<rect class="hit" x="481.3" y="236" width="25.8" height="22"><title>Build · 9s</title></rect>
+<rect class="hit" x="507" y="236" width="14.3" height="22"><title>Post Run actions/setup-node@v7 · 5s</title></rect>
+<rect class="hit" x="521.3" y="236" width="5.7" height="22"><title>Post Run actions/checkout@v7 · 2s</title></rect>
+<rect class="bg" x="535.8" y="240" width="47.6" height="15"/>
+<text class="small halo" x="538.8" y="251"><tspan class="t2 num">1m 07s</tspan></text>
+</g>
+<g><title>check (windows-latest, 22) · success · waited 1m 14s, ran 53s · 30s of slack</title>
+<text class="t2" x="24" y="277">check (windows-latest, 22)</text>
+<path class="wait-other" d="M236.2 273H445.9"/>
+<rect class="other" x="446.9" y="266" width="151.6" height="14" rx="3"/>
+<rect class="gap" x="460.2" y="266" width="2" height="14"/>
+<rect class="gap" x="474.5" y="266" width="2" height="14"/>
+<rect class="gap" x="528.9" y="266" width="2" height="14"/>
+<rect class="gap" x="557.5" y="266" width="2" height="14"/>
+<rect class="gap" x="583.3" y="266" width="2" height="14"/>
+<rect class="hit" x="449.8" y="262" width="11.4" height="22"><title>Run actions/checkout@v7 · 4s</title></rect>
+<rect class="hit" x="461.2" y="262" width="14.3" height="22"><title>Run actions/setup-node@v7 · 5s</title></rect>
+<rect class="hit" x="475.5" y="262" width="54.4" height="22"><title>Run npm ci · 19s</title></rect>
+<rect class="hit" x="529.9" y="262" width="5.7" height="22"><title>Typecheck · 2s</title></rect>
+<rect class="hit" x="535.6" y="262" width="22.9" height="22"><title>Lint · 8s</title></rect>
+<rect class="hit" x="558.5" y="262" width="5.7" height="22"><title>Test · 2s</title></rect>
+<rect class="hit" x="564.2" y="262" width="20" height="22"><title>Build · 7s</title></rect>
+<rect class="hit" x="584.3" y="262" width="5.7" height="22"><title>Post Run actions/setup-node@v7 · 2s</title></rect>
+<rect class="hit" x="590" y="262" width="5.7" height="22"><title>Post Run actions/checkout@v7 · 2s</title></rect>
+<rect class="bg" x="601.6" y="266" width="27.8" height="15"/>
+<text class="small halo" x="604.6" y="277"><tspan class="t2 num">53s</tspan></text>
+</g>
+<g><title>deploy · success · waited 4s, ran 35s · on the critical path</title>
+<text class="t1 strong" x="24" y="303">deploy</text>
+<path class="wait-crit" d="M685.4 299H694.9"/>
+<rect class="crit" x="695.9" y="292" width="100.1" height="14" rx="3"/>
+<rect class="gap" x="703.4" y="292" width="2" height="14"/>
+<rect class="gap" x="714.9" y="292" width="2" height="14"/>
+<rect class="gap" x="740.6" y="292" width="2" height="14"/>
+<rect class="gap" x="763.5" y="292" width="2" height="14"/>
+<rect class="gap" x="786.4" y="292" width="2" height="14"/>
+<rect class="hit" x="698.7" y="288" width="2.9" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="701.6" y="288" width="2.9" height="22"><title>Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="704.4" y="288" width="11.4" height="22"><title>Run actions/setup-node@v7 · 4s</title></rect>
+<rect class="hit" x="715.9" y="288" width="25.8" height="22"><title>Run npm ci · 9s</title></rect>
+<rect class="hit" x="741.6" y="288" width="22.9" height="22"><title>Build for /contextlab · 8s</title></rect>
+<rect class="hit" x="764.5" y="288" width="2.9" height="22"><title>Run actions/configure-pages@v6 · 1s</title></rect>
+<rect class="hit" x="767.4" y="288" width="2.9" height="22"><title>Run actions/upload-pages-artifact@v5 · 1s</title></rect>
+<rect class="hit" x="770.2" y="288" width="17.2" height="22"><title>Run actions/deploy-pages@v5 · 6s</title></rect>
+<rect class="hit" x="787.4" y="288" width="2.9" height="22"><title>Post Run actions/setup-node@v7 · 1s</title></rect>
+<rect class="bg" x="799" y="292" width="27.8" height="15"/>
+<text class="small halo" x="802" y="303"><tspan class="t1 num">35s</tspan></text>
+</g>
+</svg>

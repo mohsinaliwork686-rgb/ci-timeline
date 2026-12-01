@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" role="img" aria-labelledby="t d">
+<title id="t">mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io · site #28</title>
+<desc id="d">8m 41s across 2 jobs · critical path 8m 37s running (99%) + 4s waiting. Critical path: test (8m 37s), then deploy (0s). Speeding up test would save up to 8m 37s.</desc>
+<style>text{font-family:system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;font-size:12px}.num{font-variant-numeric:tabular-nums}.title{font-size:16px;font-weight:600}.sub{font-size:13px}.small{font-size:11px}.strong{font-weight:600}.hit{fill:transparent}.grid,.axis,.link{stroke-width:1;fill:none}.wait-crit,.wait-other{stroke-width:2;stroke-linecap:round;fill:none}.halo{stroke-width:4px;stroke-linejoin:round;paint-order:stroke}.bg{fill:#ffffff}.t1{fill:#191919}.t2{fill:#666666}.grid{stroke:#e7e7e7}.axis{stroke:#c2c2c2}.crit{fill:#257de0}.other{fill:#c2c2c2}.wait-crit{stroke:#257de0}.wait-other{stroke:#666666}.halo{stroke:#ffffff}.gap{fill:#ffffff}.link{stroke:#666666}.inside{fill:#ffffff}.bad{fill:#dc3c3d}@media (prefers-color-scheme: dark){.bg{fill:#191919}.t1{fill:#efefef}.t2{fill:#9c9c9c}.grid{stroke:#303030}.axis{stroke:#474747}.crit{fill:#338ced}.other{fill:#474747}.wait-crit{stroke:#338ced}.wait-other{stroke:#9c9c9c}.halo{stroke:#191919}.gap{fill:#191919}.link{stroke:#9c9c9c}.inside{fill:#ffffff}.bad{fill:#dc3c3d}}</style>
+<rect class="bg" x="0" y="0" width="960" height="196"/>
+<text class="t1 title" x="24" y="34">mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io · site #28</text>
+<text class="t2 sub" x="24" y="56">8m 41s across 2 jobs · critical path 8m 37s running (99%) + 4s waiting</text>
+<rect class="crit" x="24" y="70" width="12" height="12" rx="3"/>
+<text class="t2" x="42" y="80">Critical path</text>
+<rect class="other" x="157.6" y="70" width="12" height="12" rx="3"/>
+<text class="t2" x="175.6" y="80">Other jobs</text>
+<path class="wait-other" d="M270.6 76H280.6"/>
+<text class="t2" x="287.6" y="80">Waiting to start</text>
+<line class="grid" x1="144" y1="98" x2="144" y2="156"/>
+<text class="t2 small num" x="144" y="174" text-anchor="middle">0</text>
+<line class="grid" x1="294.2" y1="98" x2="294.2" y2="156"/>
+<text class="t2 small num" x="294.2" y="174" text-anchor="middle">2m</text>
+<line class="grid" x1="444.3" y1="98" x2="444.3" y2="156"/>
+<text class="t2 small num" x="444.3" y="174" text-anchor="middle">4m</text>
+<line class="grid" x1="594.5" y1="98" x2="594.5" y2="156"/>
+<text class="t2 small num" x="594.5" y="174" text-anchor="middle">6m</text>
+<line class="grid" x1="744.7" y1="98" x2="744.7" y2="156"/>
+<text class="t2 small num" x="744.7" y="174" text-anchor="middle">8m</text>
+<line class="axis" x1="144" y1="156" x2="796" y2="156"/>
+<path class="link" d="M794.7 124V136"/>
+<g><title>test · cancelled · waited 3s, ran 8m 37s · on the critical path</title>
+<text class="t1 strong" x="24" y="121">test</text>
+<path class="wait-crit" d="M145 117H146.8"/>
+<rect class="crit" x="147.8" y="110" width="647" height="14" rx="3"/>
+<rect class="gap" x="153" y="110" width="2" height="14"/>
+<rect class="gap" x="160.5" y="110" width="2" height="14"/>
+<rect class="hit" x="149" y="106" width="1.3" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="150.3" y="106" width="3.8" height="22"><title>Run actions/checkout@v7 · 3s</title></rect>
+<rect class="hit" x="154" y="106" width="5" height="22"><title>Run actions/setup-node@v7 · 4s</title></rect>
+<rect class="hit" x="159" y="106" width="2.5" height="22"><title>Run npm ci · 2s</title></rect>
+<rect class="hit" x="161.5" y="106" width="630.7" height="22"><title>Make sure Chrome is present · 8m 24s</title></rect>
+<text class="inside small" x="167.5" y="120.5">Make sure Chrome is present</text>
+<rect class="bg" x="797.7" y="110" width="126.8" height="15"/>
+<text class="small halo" x="800.7" y="121"><tspan class="t1 num">8m 37s</tspan><tspan class="t2" dx="6">–</tspan><tspan class="t2" dx="4">cancelled</tspan></text>
+</g>
+<g><title>deploy · cancelled · waited 1s, ran 0s · on the critical path</title>
+<text class="t1 strong" x="24" y="147">deploy</text>
+<rect class="crit" x="795" y="139" width="2" height="8"/>
+<rect class="bg" x="801" y="136" width="100.4" height="15"/>
+<text class="small halo" x="804" y="147"><tspan class="t1 num">0s</tspan><tspan class="t2" dx="6">–</tspan><tspan class="t2" dx="4">cancelled</tspan></text>
+</g>
+</svg>

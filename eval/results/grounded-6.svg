@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="t d">
+<title id="t">mohsinaliwork686-rgb/grounded · ci #6</title>
+<desc id="d">45s across 6 jobs · critical path 42s running (93%) + 3s waiting. Critical path: test (3.12) (42s). Speeding up test (all 3 jobs) would save up to 3s.</desc>
+<style>text{font-family:system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;font-size:12px}.num{font-variant-numeric:tabular-nums}.title{font-size:16px;font-weight:600}.sub{font-size:13px}.small{font-size:11px}.strong{font-weight:600}.hit{fill:transparent}.grid,.axis,.link{stroke-width:1;fill:none}.wait-crit,.wait-other{stroke-width:2;stroke-linecap:round;fill:none}.halo{stroke-width:4px;stroke-linejoin:round;paint-order:stroke}.bg{fill:#ffffff}.t1{fill:#191919}.t2{fill:#666666}.grid{stroke:#e7e7e7}.axis{stroke:#c2c2c2}.crit{fill:#257de0}.other{fill:#c2c2c2}.wait-crit{stroke:#257de0}.wait-other{stroke:#666666}.halo{stroke:#ffffff}.gap{fill:#ffffff}.link{stroke:#666666}.inside{fill:#ffffff}.bad{fill:#dc3c3d}@media (prefers-color-scheme: dark){.bg{fill:#191919}.t1{fill:#efefef}.t2{fill:#9c9c9c}.grid{stroke:#303030}.axis{stroke:#474747}.crit{fill:#338ced}.other{fill:#474747}.wait-crit{stroke:#338ced}.wait-other{stroke:#9c9c9c}.halo{stroke:#191919}.gap{fill:#191919}.link{stroke:#9c9c9c}.inside{fill:#ffffff}.bad{fill:#dc3c3d}}</style>
+<rect class="bg" x="0" y="0" width="960" height="300"/>
+<text class="t1 title" x="24" y="34">mohsinaliwork686-rgb/grounded · ci #6</text>
+<text class="t2 sub" x="24" y="56">45s across 6 jobs · critical path 42s running (93%) + 3s waiting</text>
+<rect class="crit" x="24" y="70" width="12" height="12" rx="3"/>
+<text class="t2" x="42" y="80">Critical path</text>
+<rect class="other" x="157.6" y="70" width="12" height="12" rx="3"/>
+<text class="t2" x="175.6" y="80">Other jobs</text>
+<path class="wait-other" d="M270.6 76H280.6"/>
+<text class="t2" x="287.6" y="80">Waiting to start</text>
+<line class="grid" x1="144" y1="98" x2="144" y2="260"/>
+<text class="t2 small num" x="144" y="278" text-anchor="middle">0</text>
+<line class="grid" x1="288.9" y1="98" x2="288.9" y2="260"/>
+<text class="t2 small num" x="288.9" y="278" text-anchor="middle">10s</text>
+<line class="grid" x1="433.8" y1="98" x2="433.8" y2="260"/>
+<text class="t2 small num" x="433.8" y="278" text-anchor="middle">20s</text>
+<line class="grid" x1="578.7" y1="98" x2="578.7" y2="260"/>
+<text class="t2 small num" x="578.7" y="278" text-anchor="middle">30s</text>
+<line class="grid" x1="723.6" y1="98" x2="723.6" y2="260"/>
+<text class="t2 small num" x="723.6" y="278" text-anchor="middle">40s</text>
+<line class="axis" x1="144" y1="260" x2="796" y2="260"/>
+<g><title>lint · success · waited 3s, ran 39s · 3s of slack</title>
+<text class="t2" x="24" y="121">lint</text>
+<path class="wait-other" d="M145 117H186.5"/>
+<rect class="other" x="187.5" y="110" width="565.1" height="14" rx="3"/>
+<rect class="gap" x="215.4" y="110" width="2" height="14"/>
+<rect class="gap" x="229.9" y="110" width="2" height="14"/>
+<rect class="gap" x="534.2" y="110" width="2" height="14"/>
+<rect class="hit" x="202" y="106" width="14.5" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="216.4" y="106" width="14.5" height="22"><title>Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="230.9" y="106" width="304.3" height="22"><title>Run pip install -e ".[dev]" · 21s</title></rect>
+<rect class="hit" x="535.2" y="106" width="188.4" height="22"><title>Run mypy · 13s</title></rect>
+<rect class="bg" x="755.5" y="110" width="27.8" height="15"/>
+<text class="small halo" x="758.5" y="121"><tspan class="t2 num">39s</tspan></text>
+</g>
+<g><title>promptlint · success · waited 3s, ran 14s · 28s of slack</title>
+<text class="t2" x="24" y="147">promptlint</text>
+<path class="wait-other" d="M145 143H186.5"/>
+<rect class="other" x="187.5" y="136" width="202.8" height="14" rx="3"/>
+<rect class="gap" x="215.4" y="136" width="2" height="14"/>
+<rect class="gap" x="229.9" y="136" width="2" height="14"/>
+<rect class="hit" x="202" y="132" width="14.5" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="216.4" y="132" width="14.5" height="22"><title>Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="230.9" y="132" width="130.4" height="22"><title>Run pip install "git+https://github.com/mohsinaliwork686-rgb/promptlint@v0.1.0" · 9s</title></rect>
+<rect class="bg" x="393.3" y="136" width="27.8" height="15"/>
+<text class="small halo" x="396.3" y="147"><tspan class="t2 num">14s</tspan></text>
+</g>
+<g><title>test (3.12) · success · waited 3s, ran 42s · on the critical path</title>
+<text class="t1 strong" x="24" y="173">test (3.12)</text>
+<path class="wait-crit" d="M145 169H186.5"/>
+<rect class="crit" x="187.5" y="162" width="608.5" height="14" rx="3"/>
+<rect class="gap" x="215.4" y="162" width="2" height="14"/>
+<rect class="gap" x="229.9" y="162" width="2" height="14"/>
+<rect class="gap" x="258.9" y="162" width="2" height="14"/>
+<rect class="gap" x="534.2" y="162" width="2" height="14"/>
+<rect class="hit" x="202" y="158" width="14.5" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="216.4" y="158" width="14.5" height="22"><title>Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="230.9" y="158" width="29" height="22"><title>Run python -m pip install --upgrade pip · 2s</title></rect>
+<rect class="hit" x="259.9" y="158" width="275.3" height="22"><title>Run pip install -e ".[dev]" · 19s</title></rect>
+<rect class="hit" x="535.2" y="158" width="231.8" height="22"><title>Run pytest · 16s</title></rect>
+<text class="inside small" x="265.9" y="172.5">Run pip install -e ".[dev]"</text>
+<rect class="bg" x="799" y="162" width="27.8" height="15"/>
+<text class="small halo" x="802" y="173"><tspan class="t1 num">42s</tspan></text>
+</g>
+<g><title>test (3.13) · success · waited 3s, ran 32s · 10s of slack</title>
+<text class="t2" x="24" y="199">test (3.13)</text>
+<path class="wait-other" d="M145 195H186.5"/>
+<rect class="other" x="187.5" y="188" width="463.6" height="14" rx="3"/>
+<rect class="gap" x="215.4" y="188" width="2" height="14"/>
+<rect class="gap" x="229.9" y="188" width="2" height="14"/>
+<rect class="gap" x="432.8" y="188" width="2" height="14"/>
+<rect class="hit" x="202" y="184" width="14.5" height="22"><title>Run actions/checkout@v7 · 1s</title></rect>
+<rect class="hit" x="216.4" y="184" width="14.5" height="22"><title>Run python -m pip install --upgrade pip · 1s</title></rect>
+<rect class="hit" x="230.9" y="184" width="202.8" height="22"><title>Run pip install -e ".[dev]" · 14s</title></rect>
+<rect class="hit" x="433.8" y="184" width="188.4" height="22"><title>Run pytest · 13s</title></rect>
+<rect class="bg" x="654.1" y="188" width="27.8" height="15"/>
+<text class="small halo" x="657.1" y="199"><tspan class="t2 num">32s</tspan></text>
+</g>
+<g><title>test (3.14) · success · waited 3s, ran 42s · 0s of slack</title>
+<text class="t2" x="24" y="225">test (3.14)</text>
+<path class="wait-other" d="M145 221H186.5"/>
+<rect class="other" x="187.5" y="214" width="608.5" height="14" rx="3"/>
+<rect class="gap" x="244.4" y="214" width="2" height="14"/>
+<rect class="gap" x="258.9" y="214" width="2" height="14"/>
+<rect class="gap" x="302.4" y="214" width="2" height="14"/>
+<rect class="gap" x="534.2" y="214" width="2" height="14"/>
+<rect class="gap" x="751.5" y="214" width="2" height="14"/>
+<rect class="hit" x="202" y="210" width="43.5" height="22"><title>Run actions/checkout@v7 · 3s</title></rect>
+<rect class="hit" x="245.4" y="210" width="14.5" height="22"><title>Run actions/setup-python@v7 · 1s</title></rect>
+<rect class="hit" x="259.9" y="210" width="43.5" height="22"><title>Run python -m pip install --upgrade pip · 3s</title></rect>
+<rect class="hit" x="303.4" y="210" width="231.8" height="22"><title>Run pip install -e ".[dev]" · 16s</title></rect>
+<rect class="hit" x="535.2" y="210" width="217.3" height="22"><title>Run pytest · 15s</title></rect>
+<rect class="hit" x="752.5" y="210" width="14.5" height="22"><title>Post Run actions/setup-python@v7 · 1s</title></rect>
+<rect class="bg" x="799" y="214" width="27.8" height="15"/>
+<text class="small halo" x="802" y="225"><tspan class="t2 num">42s</tspan></text>
+</g>
+<g><title>web · success · waited 3s, ran 31s · 11s of slack</title>
+<text class="t2" x="24" y="251">web</text>
+<path class="wait-other" d="M145 247H186.5"/>
+<rect class="other" x="187.5" y="240" width="449.2" height="14" rx="3"/>
+<rect class="gap" x="215.4" y="240" width="2" height="14"/>
+<rect class="gap" x="273.4" y="240" width="2" height="14"/>
+<rect class="gap" x="374.8" y="240" width="2" height="14"/>
+<rect class="gap" x="418.3" y="240" width="2" height="14"/>
+<rect class="gap" x="447.3" y="240" width="2" height="14"/>
+<rect class="gap" x="490.7" y="240" width="2" height="14"/>
+<rect class="hit" x="202" y="236" width="14.5" height="22"><title>Set up job · 1s</title></rect>
+<rect class="hit" x="216.4" y="236" width="58" height="22"><title>Run actions/setup-node@v7 · 4s</title></rect>
+<rect class="hit" x="274.4" y="236" width="101.4" height="22"><title>Run npm ci · 7s</title></rect>
+<rect class="hit" x="375.8" y="236" width="43.5" height="22"><title>Run npm run lint · 3s</title></rect>
+<rect class="hit" x="419.3" y="236" width="29" height="22"><title>Run npm run typecheck · 2s</title></rect>
+<rect class="hit" x="448.3" y="236" width="43.5" height="22"><title>Run npm test · 3s</title></rect>
+<rect class="hit" x="491.7" y="236" width="101.4" height="22"><title>Run npm run build · 7s</title></rect>
+<rect class="bg" x="639.6" y="240" width="27.8" height="15"/>
+<text class="small halo" x="642.6" y="251"><tspan class="t2 num">31s</tspan></text>
+</g>
+</svg>
