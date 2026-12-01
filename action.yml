@@ -1,0 +1,52 @@
+name: ci-timeline
+description: Find the critical path of this workflow run and write it to the job summary.
+author: Mohsin Ali
+branding:
+  icon: clock
+  color: blue
+
+inputs:
+  token:
+    description: A token that can read this repository's Actions runs.
+    default: ${{ github.token }}
+  repository:
+    description: The repository, owner/name.
+    default: ${{ github.repository }}
+  run-id:
+    description: The run to read. By default, the one this step is part of.
+    default: ${{ github.run_id }}
+  output:
+    description: Where to write the SVG timeline.
+    default: timeline.svg
+  comment:
+    description: >-
+      "true" comments on the pull request, editing its earlier comment rather than adding
+      another. Needs `pull-requests: write`, and does nothing outside a pull request.
+    default: "false"
+
+runs:
+  using: composite
+  steps:
+    # A virtual environment of its own, so it works whether or not the runner's Python is
+    # managed by the system. Linux and macOS runners.
+    - shell: bash
+      env:
+        ACTION_PATH: ${{ github.action_path }}
+      run: |
+        python3 -m venv "$RUNNER_TEMP/ci-timeline"
+        "$RUNNER_TEMP/ci-timeline/bin/python" -m pip install --quiet "$ACTION_PATH"
+    - shell: bash
+      env:
+        GH_TOKEN: ${{ inputs.token }}
+        CI_TIMELINE_REPO: ${{ inputs.repository }}
+        CI_TIMELINE_RUN: ${{ inputs.run-id }}
+        CI_TIMELINE_OUTPUT: ${{ inputs.output }}
+        CI_TIMELINE_COMMENT: ${{ inputs.comment }}
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+      run: |
+        args=(--repo "$CI_TIMELINE_REPO" --run "$CI_TIMELINE_RUN" --svg "$CI_TIMELINE_OUTPUT")
+        args+=(--no-cache --summary "$GITHUB_STEP_SUMMARY")
+        if [ "$CI_TIMELINE_COMMENT" = "true" ] && [ -n "$PR_NUMBER" ]; then
+          args+=(--comment "$PR_NUMBER")
+        fi
+        "$RUNNER_TEMP/ci-timeline/bin/ci-timeline" "${args[@]}"
