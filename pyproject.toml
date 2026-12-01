@@ -1,0 +1,56 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ci-timeline"
+version = "0.1.0"
+description = "Find the critical path of a GitHub Actions run, and see which job is worth making faster."
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Mohsin Ali" }]
+keywords = ["github-actions", "ci", "critical-path", "timeline", "developer-experience"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Software Development :: Build Tools",
+]
+dependencies = [
+  "httpx>=0.28",
+  "pyyaml>=6.0.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.13", "types-PyYAML>=6.0"]
+
+[project.urls]
+Homepage = "https://github.com/mohsinaliwork686-rgb/ci-timeline"
+
+[project.scripts]
+ci-timeline = "ci_timeline.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ci_timeline"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests", "eval"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["ci_timeline"]
+
+[tool.mypy]
+strict = true
+packages = ["ci_timeline"]
+mypy_path = "src"

@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv*/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.env.local
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+.DS_Store
+
+# the eval's local cache of API responses
+.cache/
+# the default output of the command
+timeline.svg
