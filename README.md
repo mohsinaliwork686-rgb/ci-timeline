@@ -7,6 +7,11 @@
 **Find the jobs that decide how long a GitHub Actions run takes, and how much making each one
 faster would really save.**
 
+**Result:** on 101 real GitHub Actions runs, in all 65 with jobs in parallel, making the slowest
+job take no time at all would have saved less than half of its running time (a median of 9%); in
+38 of them the best single change was a whole matrix job, every leg together.
+[How it was measured](#what-the-measurements-found)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/timeline-dark.svg">
   <img alt="A timeline of one CI run: six matrix check jobs and an e2e job run side by side, then a deploy job. The critical path, check on Windows with Node 20 and then deploy, is drawn in blue and the rest in grey. A thin line before each bar shows the wait before it started." src="docs/images/timeline-light.svg">
@@ -155,6 +160,27 @@ after five minutes of waiting, drawn as a long thin line, and runs for one minut
 | hookline #3 | 1m 44s | build and test (ubuntu-latest) | all 3 `build` jobs, up to 1m 39s | saves 30s of its 1m 42s |
 | grounded #6 | 45s | test (3.12), tied with test (3.14) | all 3 `test` jobs, up to 3s | saves nothing: a tie |
 | rotadesk #10 | 6m 05s | build and test (macos-latest) | nothing: 5m 04s was a runner queue | saves nothing: 4m 28s of slack |
+
+## What broke
+
+- **A re-run hides which jobs it really ran.** On an evalboard run where only `deploy` was re-run,
+  GitHub listed the seven other jobs under the new attempt number, with a new `created_at` but
+  their start and finish times from the first attempt. Going by the attempt number, they looked
+  re-run. So a job that finished before the attempt started counts as carried over, which no job
+  of the attempt itself can do, and a test on that recorded run checks two of its attempts.
+- **A finished run still changes.** The plan cached a run once it had completed, because a
+  completed run never changes. A re-run changes it. So the run itself is fetched again on every
+  use, one request, while its attempts, their jobs and the workflow files stay cached; `--offline`
+  reads only the cache.
+- **One push to eleven repositories made the runs queue.** At 09:53 UTC on 29 November a README
+  change went to eleven of the measured repositories within a minute. In the 11 runs that started
+  then, the critical path's median wait was 82s, against 6s for every other run, and 6 of them
+  spent more time waiting than running. The timestamps show the queue but not its cause: the
+  account's limit on jobs running at once is my reading, not something the API reports.
+  `measure.py` reports that minute's runs on their own.
+- **The wait was drawn where nobody could see it.** The plan drew the wait before each job as a
+  light grey wash. It sat too close to the gridlines to see, in dark mode especially, so the wait
+  is a thin line now.
 
 ## What it doesn't promise
 
