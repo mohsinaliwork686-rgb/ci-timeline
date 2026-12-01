@@ -1,0 +1,931 @@
+{
+ "recorded": "GitHub REST API response, recorded by ci-timeline 0.1.0 on 2026-11-29. Body only: no request or response headers are kept.",
+ "url": "/repos/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290/attempts/1/jobs",
+ "status": 200,
+ "pages": 1,
+ "body": {
+  "total_count": 8,
+  "jobs": [
+   {
+    "id": 141304608544,
+    "run_id": 46249612290,
+    "workflow_name": "ci",
+    "head_branch": "main",
+    "run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOVbsybc8AAAAg5mk3IA",
+    "head_sha": "cdc0a3a77ae68c9f7531d538073b286b3c334573",
+    "url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/jobs/141304608544",
+    "html_url": "https://github.com/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290/job/141304608544",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T09:53:36Z",
+    "started_at": "2026-11-29T09:54:00Z",
+    "completed_at": "2026-11-29T09:54:51Z",
+    "name": "e2e",
+    "steps": [
+     {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1,
+      "started_at": "2026-11-29T09:54:01Z",
+      "completed_at": "2026-11-29T09:54:01Z"
+     },
+     {
+      "name": "Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2,
+      "started_at": "2026-11-29T09:54:01Z",
+      "completed_at": "2026-11-29T09:54:02Z"
+     },
+     {
+      "name": "Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3,
+      "started_at": "2026-11-29T09:54:02Z",
+      "completed_at": "2026-11-29T09:54:03Z"
+     },
+     {
+      "name": "Run npm ci",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4,
+      "started_at": "2026-11-29T09:54:03Z",
+      "completed_at": "2026-11-29T09:54:14Z"
+     },
+     {
+      "name": "Run npm run build",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 5,
+      "started_at": "2026-11-29T09:54:14Z",
+      "completed_at": "2026-11-29T09:54:22Z"
+     },
+     {
+      "name": "Make sure Chrome is present",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 6,
+      "started_at": "2026-11-29T09:54:22Z",
+      "completed_at": "2026-11-29T09:54:37Z"
+     },
+     {
+      "name": "Run npm run e2e",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 7,
+      "started_at": "2026-11-29T09:54:37Z",
+      "completed_at": "2026-11-29T09:54:47Z"
+     },
+     {
+      "name": "Post Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 13,
+      "started_at": "2026-11-29T09:54:47Z",
+      "completed_at": "2026-11-29T09:54:49Z"
+     },
+     {
+      "name": "Post Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 14,
+      "started_at": "2026-11-29T09:54:49Z",
+      "completed_at": "2026-11-29T09:54:49Z"
+     },
+     {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 15,
+      "started_at": "2026-11-29T09:54:49Z",
+      "completed_at": "2026-11-29T09:54:49Z"
+     }
+    ],
+    "check_run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/check-runs/141304608544",
+    "labels": [
+     "ubuntu-latest"
+    ],
+    "runner_id": 1000000557,
+    "runner_name": "GitHub Actions 1000000557",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+   },
+   {
+    "id": 141304608831,
+    "run_id": 46249612290,
+    "workflow_name": "ci",
+    "head_branch": "main",
+    "run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOVbsybc8AAAAg5mk4Pw",
+    "head_sha": "cdc0a3a77ae68c9f7531d538073b286b3c334573",
+    "url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/jobs/141304608831",
+    "html_url": "https://github.com/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290/job/141304608831",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T09:53:36Z",
+    "started_at": "2026-11-29T09:54:17Z",
+    "completed_at": "2026-11-29T09:55:10Z",
+    "name": "check (windows-latest, 22)",
+    "steps": [
+     {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1,
+      "started_at": "2026-11-29T09:54:17Z",
+      "completed_at": "2026-11-29T09:54:18Z"
+     },
+     {
+      "name": "Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2,
+      "started_at": "2026-11-29T09:54:18Z",
+      "completed_at": "2026-11-29T09:54:22Z"
+     },
+     {
+      "name": "Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3,
+      "started_at": "2026-11-29T09:54:22Z",
+      "completed_at": "2026-11-29T09:54:26Z"
+     },
+     {
+      "name": "Run npm ci",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4,
+      "started_at": "2026-11-29T09:54:26Z",
+      "completed_at": "2026-11-29T09:54:43Z"
+     },
+     {
+      "name": "Typecheck",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 5,
+      "started_at": "2026-11-29T09:54:43Z",
+      "completed_at": "2026-11-29T09:54:46Z"
+     },
+     {
+      "name": "Lint",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 6,
+      "started_at": "2026-11-29T09:54:46Z",
+      "completed_at": "2026-11-29T09:54:55Z"
+     },
+     {
+      "name": "Test",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 7,
+      "started_at": "2026-11-29T09:54:55Z",
+      "completed_at": "2026-11-29T09:54:57Z"
+     },
+     {
+      "name": "Build",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 8,
+      "started_at": "2026-11-29T09:54:57Z",
+      "completed_at": "2026-11-29T09:55:04Z"
+     },
+     {
+      "name": "Post Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 15,
+      "started_at": "2026-11-29T09:55:04Z",
+      "completed_at": "2026-11-29T09:55:07Z"
+     },
+     {
+      "name": "Post Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 16,
+      "started_at": "2026-11-29T09:55:07Z",
+      "completed_at": "2026-11-29T09:55:08Z"
+     },
+     {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 17,
+      "started_at": "2026-11-29T09:55:08Z",
+      "completed_at": "2026-11-29T09:55:08Z"
+     }
+    ],
+    "check_run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/check-runs/141304608831",
+    "labels": [
+     "windows-latest"
+    ],
+    "runner_id": 1000000565,
+    "runner_name": "GitHub Actions 1000000565",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+   },
+   {
+    "id": 141304608894,
+    "run_id": 46249612290,
+    "workflow_name": "ci",
+    "head_branch": "main",
+    "run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOVbsybc8AAAAg5mk4fg",
+    "head_sha": "cdc0a3a77ae68c9f7531d538073b286b3c334573",
+    "url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/jobs/141304608894",
+    "html_url": "https://github.com/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290/job/141304608894",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T09:53:36Z",
+    "started_at": "2026-11-29T09:54:33Z",
+    "completed_at": "2026-11-29T09:55:45Z",
+    "name": "check (windows-latest, 20)",
+    "steps": [
+     {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1,
+      "started_at": "2026-11-29T09:54:34Z",
+      "completed_at": "2026-11-29T09:54:35Z"
+     },
+     {
+      "name": "Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2,
+      "started_at": "2026-11-29T09:54:35Z",
+      "completed_at": "2026-11-29T09:54:40Z"
+     },
+     {
+      "name": "Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3,
+      "started_at": "2026-11-29T09:54:40Z",
+      "completed_at": "2026-11-29T09:54:48Z"
+     },
+     {
+      "name": "Run npm ci",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4,
+      "started_at": "2026-11-29T09:54:48Z",
+      "completed_at": "2026-11-29T09:55:15Z"
+     },
+     {
+      "name": "Typecheck",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 5,
+      "started_at": "2026-11-29T09:55:15Z",
+      "completed_at": "2026-11-29T09:55:20Z"
+     },
+     {
+      "name": "Lint",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 6,
+      "started_at": "2026-11-29T09:55:20Z",
+      "completed_at": "2026-11-29T09:55:25Z"
+     },
+     {
+      "name": "Test",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 7,
+      "started_at": "2026-11-29T09:55:25Z",
+      "completed_at": "2026-11-29T09:55:28Z"
+     },
+     {
+      "name": "Build",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 8,
+      "started_at": "2026-11-29T09:55:28Z",
+      "completed_at": "2026-11-29T09:55:40Z"
+     },
+     {
+      "name": "Post Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 15,
+      "started_at": "2026-11-29T09:55:40Z",
+      "completed_at": "2026-11-29T09:55:42Z"
+     },
+     {
+      "name": "Post Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 16,
+      "started_at": "2026-11-29T09:55:42Z",
+      "completed_at": "2026-11-29T09:55:44Z"
+     },
+     {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 17,
+      "started_at": "2026-11-29T09:55:44Z",
+      "completed_at": "2026-11-29T09:55:44Z"
+     }
+    ],
+    "check_run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/check-runs/141304608894",
+    "labels": [
+     "windows-latest"
+    ],
+    "runner_id": 1000000574,
+    "runner_name": "GitHub Actions 1000000574",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+   },
+   {
+    "id": 141304608926,
+    "run_id": 46249612290,
+    "workflow_name": "ci",
+    "head_branch": "main",
+    "run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOVbsybc8AAAAg5mk4ng",
+    "head_sha": "cdc0a3a77ae68c9f7531d538073b286b3c334573",
+    "url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/jobs/141304608926",
+    "html_url": "https://github.com/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290/job/141304608926",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T09:53:36Z",
+    "started_at": "2026-11-29T09:54:24Z",
+    "completed_at": "2026-11-29T09:55:00Z",
+    "name": "check (ubuntu-latest, 20)",
+    "steps": [
+     {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1,
+      "started_at": "2026-11-29T09:54:24Z",
+      "completed_at": "2026-11-29T09:54:25Z"
+     },
+     {
+      "name": "Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2,
+      "started_at": "2026-11-29T09:54:25Z",
+      "completed_at": "2026-11-29T09:54:26Z"
+     },
+     {
+      "name": "Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3,
+      "started_at": "2026-11-29T09:54:26Z",
+      "completed_at": "2026-11-29T09:54:32Z"
+     },
+     {
+      "name": "Run npm ci",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4,
+      "started_at": "2026-11-29T09:54:32Z",
+      "completed_at": "2026-11-29T09:54:42Z"
+     },
+     {
+      "name": "Typecheck",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 5,
+      "started_at": "2026-11-29T09:54:42Z",
+      "completed_at": "2026-11-29T09:54:45Z"
+     },
+     {
+      "name": "Lint",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 6,
+      "started_at": "2026-11-29T09:54:45Z",
+      "completed_at": "2026-11-29T09:54:47Z"
+     },
+     {
+      "name": "Test",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 7,
+      "started_at": "2026-11-29T09:54:47Z",
+      "completed_at": "2026-11-29T09:54:48Z"
+     },
+     {
+      "name": "Build",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 8,
+      "started_at": "2026-11-29T09:54:48Z",
+      "completed_at": "2026-11-29T09:54:57Z"
+     },
+     {
+      "name": "Post Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 15,
+      "started_at": "2026-11-29T09:54:57Z",
+      "completed_at": "2026-11-29T09:54:58Z"
+     },
+     {
+      "name": "Post Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 16,
+      "started_at": "2026-11-29T09:54:58Z",
+      "completed_at": "2026-11-29T09:54:58Z"
+     },
+     {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 17,
+      "started_at": "2026-11-29T09:54:58Z",
+      "completed_at": "2026-11-29T09:54:58Z"
+     }
+    ],
+    "check_run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/check-runs/141304608926",
+    "labels": [
+     "ubuntu-latest"
+    ],
+    "runner_id": 1000000567,
+    "runner_name": "GitHub Actions 1000000567",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+   },
+   {
+    "id": 141304608942,
+    "run_id": 46249612290,
+    "workflow_name": "ci",
+    "head_branch": "main",
+    "run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOVbsybc8AAAAg5mk4rg",
+    "head_sha": "cdc0a3a77ae68c9f7531d538073b286b3c334573",
+    "url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/jobs/141304608942",
+    "html_url": "https://github.com/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290/job/141304608942",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T09:53:36Z",
+    "started_at": "2026-11-29T09:54:32Z",
+    "completed_at": "2026-11-29T09:55:02Z",
+    "name": "check (ubuntu-latest, 22)",
+    "steps": [
+     {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1,
+      "started_at": "2026-11-29T09:54:32Z",
+      "completed_at": "2026-11-29T09:54:33Z"
+     },
+     {
+      "name": "Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2,
+      "started_at": "2026-11-29T09:54:33Z",
+      "completed_at": "2026-11-29T09:54:33Z"
+     },
+     {
+      "name": "Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3,
+      "started_at": "2026-11-29T09:54:33Z",
+      "completed_at": "2026-11-29T09:54:34Z"
+     },
+     {
+      "name": "Run npm ci",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4,
+      "started_at": "2026-11-29T09:54:34Z",
+      "completed_at": "2026-11-29T09:54:45Z"
+     },
+     {
+      "name": "Typecheck",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 5,
+      "started_at": "2026-11-29T09:54:45Z",
+      "completed_at": "2026-11-29T09:54:48Z"
+     },
+     {
+      "name": "Lint",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 6,
+      "started_at": "2026-11-29T09:54:48Z",
+      "completed_at": "2026-11-29T09:54:50Z"
+     },
+     {
+      "name": "Test",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 7,
+      "started_at": "2026-11-29T09:54:50Z",
+      "completed_at": "2026-11-29T09:54:51Z"
+     },
+     {
+      "name": "Build",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 8,
+      "started_at": "2026-11-29T09:54:51Z",
+      "completed_at": "2026-11-29T09:54:59Z"
+     },
+     {
+      "name": "Post Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 15,
+      "started_at": "2026-11-29T09:54:59Z",
+      "completed_at": "2026-11-29T09:55:00Z"
+     },
+     {
+      "name": "Post Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 16,
+      "started_at": "2026-11-29T09:55:00Z",
+      "completed_at": "2026-11-29T09:55:00Z"
+     },
+     {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 17,
+      "started_at": "2026-11-29T09:55:00Z",
+      "completed_at": "2026-11-29T09:55:00Z"
+     }
+    ],
+    "check_run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/check-runs/141304608942",
+    "labels": [
+     "ubuntu-latest"
+    ],
+    "runner_id": 1000000573,
+    "runner_name": "GitHub Actions 1000000573",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+   },
+   {
+    "id": 141304608953,
+    "run_id": 46249612290,
+    "workflow_name": "ci",
+    "head_branch": "main",
+    "run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOVbsybc8AAAAg5mk4uQ",
+    "head_sha": "cdc0a3a77ae68c9f7531d538073b286b3c334573",
+    "url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/jobs/141304608953",
+    "html_url": "https://github.com/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290/job/141304608953",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T09:53:36Z",
+    "started_at": "2026-11-29T09:54:39Z",
+    "completed_at": "2026-11-29T09:55:31Z",
+    "name": "check (macos-latest, 20)",
+    "steps": [
+     {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1,
+      "started_at": "2026-11-29T09:54:39Z",
+      "completed_at": "2026-11-29T09:54:40Z"
+     },
+     {
+      "name": "Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2,
+      "started_at": "2026-11-29T09:54:40Z",
+      "completed_at": "2026-11-29T09:54:42Z"
+     },
+     {
+      "name": "Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3,
+      "started_at": "2026-11-29T09:54:42Z",
+      "completed_at": "2026-11-29T09:54:49Z"
+     },
+     {
+      "name": "Run npm ci",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4,
+      "started_at": "2026-11-29T09:54:49Z",
+      "completed_at": "2026-11-29T09:55:04Z"
+     },
+     {
+      "name": "Typecheck",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 5,
+      "started_at": "2026-11-29T09:55:04Z",
+      "completed_at": "2026-11-29T09:55:07Z"
+     },
+     {
+      "name": "Lint",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 6,
+      "started_at": "2026-11-29T09:55:07Z",
+      "completed_at": "2026-11-29T09:55:10Z"
+     },
+     {
+      "name": "Test",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 7,
+      "started_at": "2026-11-29T09:55:10Z",
+      "completed_at": "2026-11-29T09:55:11Z"
+     },
+     {
+      "name": "Build",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 8,
+      "started_at": "2026-11-29T09:55:11Z",
+      "completed_at": "2026-11-29T09:55:23Z"
+     },
+     {
+      "name": "Post Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 15,
+      "started_at": "2026-11-29T09:55:23Z",
+      "completed_at": "2026-11-29T09:55:25Z"
+     },
+     {
+      "name": "Post Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 16,
+      "started_at": "2026-11-29T09:55:25Z",
+      "completed_at": "2026-11-29T09:55:26Z"
+     },
+     {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 17,
+      "started_at": "2026-11-29T09:55:26Z",
+      "completed_at": "2026-11-29T09:55:28Z"
+     }
+    ],
+    "check_run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/check-runs/141304608953",
+    "labels": [
+     "macos-latest"
+    ],
+    "runner_id": 1000000577,
+    "runner_name": "GitHub Actions 1000000577",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+   },
+   {
+    "id": 141304609063,
+    "run_id": 46249612290,
+    "workflow_name": "ci",
+    "head_branch": "main",
+    "run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOVbsybc8AAAAg5mk5Jw",
+    "head_sha": "cdc0a3a77ae68c9f7531d538073b286b3c334573",
+    "url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/jobs/141304609063",
+    "html_url": "https://github.com/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290/job/141304609063",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T09:53:36Z",
+    "started_at": "2026-11-29T09:54:44Z",
+    "completed_at": "2026-11-29T09:55:22Z",
+    "name": "check (macos-latest, 22)",
+    "steps": [
+     {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1,
+      "started_at": "2026-11-29T09:54:44Z",
+      "completed_at": "2026-11-29T09:54:45Z"
+     },
+     {
+      "name": "Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2,
+      "started_at": "2026-11-29T09:54:45Z",
+      "completed_at": "2026-11-29T09:54:47Z"
+     },
+     {
+      "name": "Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3,
+      "started_at": "2026-11-29T09:54:47Z",
+      "completed_at": "2026-11-29T09:54:48Z"
+     },
+     {
+      "name": "Run npm ci",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4,
+      "started_at": "2026-11-29T09:54:48Z",
+      "completed_at": "2026-11-29T09:54:59Z"
+     },
+     {
+      "name": "Typecheck",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 5,
+      "started_at": "2026-11-29T09:54:59Z",
+      "completed_at": "2026-11-29T09:55:02Z"
+     },
+     {
+      "name": "Lint",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 6,
+      "started_at": "2026-11-29T09:55:02Z",
+      "completed_at": "2026-11-29T09:55:05Z"
+     },
+     {
+      "name": "Test",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 7,
+      "started_at": "2026-11-29T09:55:05Z",
+      "completed_at": "2026-11-29T09:55:07Z"
+     },
+     {
+      "name": "Build",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 8,
+      "started_at": "2026-11-29T09:55:07Z",
+      "completed_at": "2026-11-29T09:55:14Z"
+     },
+     {
+      "name": "Post Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 15,
+      "started_at": "2026-11-29T09:55:14Z",
+      "completed_at": "2026-11-29T09:55:18Z"
+     },
+     {
+      "name": "Post Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 16,
+      "started_at": "2026-11-29T09:55:18Z",
+      "completed_at": "2026-11-29T09:55:18Z"
+     },
+     {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 17,
+      "started_at": "2026-11-29T09:55:18Z",
+      "completed_at": "2026-11-29T09:55:19Z"
+     }
+    ],
+    "check_run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/check-runs/141304609063",
+    "labels": [
+     "macos-latest"
+    ],
+    "runner_id": 1000000580,
+    "runner_name": "GitHub Actions 1000000580",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+   },
+   {
+    "id": 141305159461,
+    "run_id": 46249612290,
+    "workflow_name": "ci",
+    "head_branch": "main",
+    "run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOVbsybc8AAAAg5nGfJQ",
+    "head_sha": "cdc0a3a77ae68c9f7531d538073b286b3c334573",
+    "url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/actions/jobs/141305159461",
+    "html_url": "https://github.com/mohsinaliwork686-rgb/evalboard/actions/runs/46249612290/job/141305159461",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2026-11-29T09:55:46Z",
+    "started_at": "2026-11-29T09:55:58Z",
+    "completed_at": "2026-11-29T09:56:37Z",
+    "name": "deploy",
+    "steps": [
+     {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1,
+      "started_at": "2026-11-29T09:55:59Z",
+      "completed_at": "2026-11-29T09:56:01Z"
+     },
+     {
+      "name": "Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2,
+      "started_at": "2026-11-29T09:56:01Z",
+      "completed_at": "2026-11-29T09:56:02Z"
+     },
+     {
+      "name": "Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3,
+      "started_at": "2026-11-29T09:56:02Z",
+      "completed_at": "2026-11-29T09:56:08Z"
+     },
+     {
+      "name": "Run npm ci",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4,
+      "started_at": "2026-11-29T09:56:08Z",
+      "completed_at": "2026-11-29T09:56:21Z"
+     },
+     {
+      "name": "Build for /evalboard",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 5,
+      "started_at": "2026-11-29T09:56:21Z",
+      "completed_at": "2026-11-29T09:56:31Z"
+     },
+     {
+      "name": "Run actions/configure-pages@v6",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 6,
+      "started_at": "2026-11-29T09:56:31Z",
+      "completed_at": "2026-11-29T09:56:32Z"
+     },
+     {
+      "name": "Run actions/upload-pages-artifact@v5",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 7,
+      "started_at": "2026-11-29T09:56:32Z",
+      "completed_at": "2026-11-29T09:56:34Z"
+     },
+     {
+      "name": "Run actions/deploy-pages@v5",
+      "status": "completed",
+      "conclusion": "failure",
+      "number": 8,
+      "started_at": "2026-11-29T09:56:34Z",
+      "completed_at": "2026-11-29T09:56:35Z"
+     },
+     {
+      "name": "Post Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 15,
+      "started_at": "2026-11-29T09:56:35Z",
+      "completed_at": "2026-11-29T09:56:35Z"
+     },
+     {
+      "name": "Post Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 16,
+      "started_at": "2026-11-29T09:56:35Z",
+      "completed_at": "2026-11-29T09:56:35Z"
+     },
+     {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 17,
+      "started_at": "2026-11-29T09:56:35Z",
+      "completed_at": "2026-11-29T09:56:35Z"
+     }
+    ],
+    "check_run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/evalboard/check-runs/141305159461",
+    "labels": [
+     "ubuntu-latest"
+    ],
+    "runner_id": 1000000614,
+    "runner_name": "GitHub Actions 1000000614",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+   }
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "recorded": "GitHub REST API response, recorded by ci-timeline 0.1.0 on 2026-11-29. Body only: no request or response headers are kept.",
+ "url": "/repos/mohsinaliwork686-rgb/helmdrift/contents/.github/workflows/ci.yml?ref=4aabfe0e7cabf099f0bc0d0d8b2a9a4f094e0dc4",
+ "status": 200,
+ "pages": 1,
+ "body": {
+  "name": "ci.yml",
+  "path": ".github/workflows/ci.yml",
+  "sha": "0dfee356ed3fb1d78971a05147cc3a03db956d1f",
+  "size": 1470,
+  "url": "https://api.github.com/repos/mohsinaliwork686-rgb/helmdrift/contents/.github/workflows/ci.yml?ref=4aabfe0e7cabf099f0bc0d0d8b2a9a4f094e0dc4",
+  "html_url": "https://github.com/mohsinaliwork686-rgb/helmdrift/blob/4aabfe0e7cabf099f0bc0d0d8b2a9a4f094e0dc4/.github/workflows/ci.yml",
+  "git_url": "https://api.github.com/repos/mohsinaliwork686-rgb/helmdrift/git/blobs/0dfee356ed3fb1d78971a05147cc3a03db956d1f",
+  "download_url": "https://raw.githubusercontent.com/mohsinaliwork686-rgb/helmdrift/4aabfe0e7cabf099f0bc0d0d8b2a9a4f094e0dc4/.github/workflows/ci.yml",
+  "type": "file",
+  "content": "bmFtZTogY2kKCm9uOgogIHB1c2g6CiAgICBicmFuY2hlczogW21haW5dCiAg\ncHVsbF9yZXF1ZXN0OgogIHdvcmtmbG93X2Rpc3BhdGNoOgoKcGVybWlzc2lv\nbnM6CiAgY29udGVudHM6IHJlYWQKCmpvYnM6CiAgbGludDoKICAgIHJ1bnMt\nb246IHVidW50dS1sYXRlc3QKICAgIHN0ZXBzOgogICAgICAtIHVzZXM6IGFj\ndGlvbnMvY2hlY2tvdXRAdjcKICAgICAgLSB1c2VzOiBhY3Rpb25zL3NldHVw\nLXB5dGhvbkB2NwogICAgICAgIHdpdGg6CiAgICAgICAgICBweXRob24tdmVy\nc2lvbjogIjMuMTIiCiAgICAgIC0gcnVuOiBwaXAgaW5zdGFsbCAtZSAiLltk\nZXZdIgogICAgICAtIHJ1bjogcnVmZiBjaGVjayAuCiAgICAgIC0gcnVuOiBy\ndWZmIGZvcm1hdCAtLWNoZWNrIC4KCiAgdGVzdDoKICAgIHJ1bnMtb246ICR7\neyBtYXRyaXgub3MgfX0KICAgIHN0cmF0ZWd5OgogICAgICBmYWlsLWZhc3Q6\nIGZhbHNlCiAgICAgIG1hdHJpeDoKICAgICAgICBvczogW3VidW50dS1sYXRl\nc3QsIG1hY29zLWxhdGVzdCwgd2luZG93cy1sYXRlc3RdCiAgICAgICAgcHl0\naG9uLXZlcnNpb246IFsiMy4xMSIsICIzLjEyIiwgIjMuMTMiLCAiMy4xNCJd\nCiAgICBzdGVwczoKICAgICAgLSB1c2VzOiBhY3Rpb25zL2NoZWNrb3V0QHY3\nCiAgICAgIC0gdXNlczogYWN0aW9ucy9zZXR1cC1weXRob25AdjcKICAgICAg\nICB3aXRoOgogICAgICAgICAgcHl0aG9uLXZlcnNpb246ICR7eyBtYXRyaXgu\ncHl0aG9uLXZlcnNpb24gfX0KICAgICAgLSB1c2VzOiBhenVyZS9zZXR1cC1o\nZWxtQHY1CiAgICAgICAgd2l0aDoKICAgICAgICAgIHZlcnNpb246IHY0LjIu\nMgogICAgICAtIHJ1bjogcHl0aG9uIC1tIHBpcCBpbnN0YWxsIC0tdXBncmFk\nZSBwaXAKICAgICAgLSBydW46IHBpcCBpbnN0YWxsIC1lICIuW2Rldl0iCiAg\nICAgIC0gcnVuOiBweXRlc3QKCiAgY2x1c3RlcjoKICAgICMgQSByZWFsIGNs\ndXN0ZXI6IGluc3RhbGwgdGhlIHNhbXBsZSBjaGFydCwgY2hhbmdlIGl0IGJ5\nIGhhbmQsIGFuZCBjaGVjayBoZWxtZHJpZnQgcmVwb3J0cwogICAgIyBleGFj\ndGx5IHRoYXQsIHRoZW4gbm90aGluZyBvbmNlIGl0IGlzIHVuZG9uZS4gU2Vl\nIHNjcmlwdHMvZTJlLnNoLgogICAgcnVucy1vbjogdWJ1bnR1LWxhdGVzdAog\nICAgc3RlcHM6CiAgICAgIC0gdXNlczogYWN0aW9ucy9jaGVja291dEB2Nwog\nICAgICAtIHVzZXM6IGFjdGlvbnMvc2V0dXAtcHl0aG9uQHY3CiAgICAgICAg\nd2l0aDoKICAgICAgICAgIHB5dGhvbi12ZXJzaW9uOiAiMy4xMiIKICAgICAg\nLSB1c2VzOiBhenVyZS9zZXR1cC1oZWxtQHY1CiAgICAgICAgd2l0aDoKICAg\nICAgICAgIHZlcnNpb246IHY0LjIuMgogICAgICAtIHVzZXM6IGhlbG0va2lu\nZC1hY3Rpb25AdjEKICAgICAgICB3aXRoOgogICAgICAgICAgY2x1c3Rlcl9u\nYW1lOiBoZWxtZHJpZnQKICAgICAgLSBydW46IHBpcCBpbnN0YWxsIC1lIC4K\nICAgICAgLSBydW46IC4vc2NyaXB0cy9lMmUuc2gK\n",
+  "encoding": "base64",
+  "_links": {
+   "self": "https://api.github.com/repos/mohsinaliwork686-rgb/helmdrift/contents/.github/workflows/ci.yml?ref=4aabfe0e7cabf099f0bc0d0d8b2a9a4f094e0dc4",
+   "git": "https://api.github.com/repos/mohsinaliwork686-rgb/helmdrift/git/blobs/0dfee356ed3fb1d78971a05147cc3a03db956d1f",
+   "html": "https://github.com/mohsinaliwork686-rgb/helmdrift/blob/4aabfe0e7cabf099f0bc0d0d8b2a9a4f094e0dc4/.github/workflows/ci.yml"
+  }
+ }
+}

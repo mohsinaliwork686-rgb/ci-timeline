@@ -1,0 +1,138 @@
+{
+ "recorded": "GitHub REST API response, recorded by ci-timeline 0.1.0 on 2026-11-29. Body only: no request or response headers are kept.",
+ "url": "/repos/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/44144200898/attempts/1/jobs",
+ "status": 200,
+ "pages": 1,
+ "body": {
+  "total_count": 2,
+  "jobs": [
+   {
+    "id": 134254745274,
+    "run_id": 44144200898,
+    "workflow_name": "site",
+    "head_branch": "main",
+    "run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/44144200898",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOVCVPoM8AAAAfQjTWug",
+    "head_sha": "4e81b6894b195c48804d542d2f9231bc231efe94",
+    "url": "https://api.github.com/repos/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/jobs/134254745274",
+    "html_url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/44144200898/job/134254745274",
+    "status": "completed",
+    "conclusion": "cancelled",
+    "created_at": "2026-11-17T18:06:14Z",
+    "started_at": "2026-11-17T18:06:16Z",
+    "completed_at": "2026-11-17T18:14:53Z",
+    "name": "test",
+    "steps": [
+     {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1,
+      "started_at": "2026-11-17T18:06:17Z",
+      "completed_at": "2026-11-17T18:06:18Z"
+     },
+     {
+      "name": "Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2,
+      "started_at": "2026-11-17T18:06:18Z",
+      "completed_at": "2026-11-17T18:06:21Z"
+     },
+     {
+      "name": "Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3,
+      "started_at": "2026-11-17T18:06:21Z",
+      "completed_at": "2026-11-17T18:06:25Z"
+     },
+     {
+      "name": "Run npm ci",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4,
+      "started_at": "2026-11-17T18:06:25Z",
+      "completed_at": "2026-11-17T18:06:27Z"
+     },
+     {
+      "name": "Make sure Chrome is present",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "number": 5,
+      "started_at": "2026-11-17T18:06:27Z",
+      "completed_at": "2026-11-17T18:14:51Z"
+     },
+     {
+      "name": "Run npx playwright test",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 6,
+      "started_at": "2026-11-17T18:14:51Z",
+      "completed_at": "2026-11-17T18:14:51Z"
+     },
+     {
+      "name": "Post Run actions/setup-node@v7",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 11,
+      "started_at": "2026-11-17T18:14:51Z",
+      "completed_at": "2026-11-17T18:14:51Z"
+     },
+     {
+      "name": "Post Run actions/checkout@v7",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 12,
+      "started_at": "2026-11-17T18:14:51Z",
+      "completed_at": "2026-11-17T18:14:51Z"
+     },
+     {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 13,
+      "started_at": "2026-11-17T18:14:51Z",
+      "completed_at": "2026-11-17T18:14:51Z"
+     }
+    ],
+    "check_run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/check-runs/134254745274",
+    "labels": [
+     "ubuntu-latest"
+    ],
+    "runner_id": 1000000440,
+    "runner_name": "GitHub Actions 1000000440",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+   },
+   {
+    "id": 134260307149,
+    "run_id": 44144200898,
+    "workflow_name": "site",
+    "head_branch": "main",
+    "run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/44144200898",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOVCVPoM8AAAAfQom0zQ",
+    "head_sha": "4e81b6894b195c48804d542d2f9231bc231efe94",
+    "url": "https://api.github.com/repos/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/jobs/134260307149",
+    "html_url": "https://github.com/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/actions/runs/44144200898/job/134260307149",
+    "status": "completed",
+    "conclusion": "cancelled",
+    "created_at": "2026-11-17T18:14:54Z",
+    "started_at": "2026-11-17T18:14:54Z",
+    "completed_at": "2026-11-17T18:14:53Z",
+    "name": "deploy",
+    "steps": [],
+    "check_run_url": "https://api.github.com/repos/mohsinaliwork686-rgb/mohsinaliwork686-rgb.github.io/check-runs/134260307149",
+    "labels": [
+     "ubuntu-latest"
+    ],
+    "runner_id": null,
+    "runner_name": null,
+    "runner_group_id": null,
+    "runner_group_name": null
+   }
+  ]
+ }
+}
